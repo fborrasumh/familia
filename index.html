@@ -626,7 +626,6 @@ th{color:#2E4B6B}
   <header class="sh" style="--c:#2E4B6B"><div class="sh-ico"><svg class="i"><use href="#i-book"/></svg></div><div><p class="sh-step" data-i18n="h.hub">Sección</p><h2 data-i18n="h.guia">La guía docente</h2><p class="sh-lede" data-i18n="h.guia.lede">Lo que dice la guía (texto literal) y cómo se relaciona con esta app. Para el profesorado: exportar el banco de preguntas a Moodle.</p></div></header>
   <div class="card" id="guiaFicha"></div>
   <div class="card" id="guiaRA"></div>
-  <div class="card" id="guiaObs"></div>
   <div class="card"><h3 data-i18n="h.prof">Profesorado</h3><p data-i18n="h.prof.txt">El banco de preguntas se exporta en formato GIFT (Moodle), con la penalización de la guía en cada opción incorrecta, en el idioma activo. Las preguntas están pendientes de vuestra revisión.</p><div class="actions"><button class="btn btn-ghost" id="btnGift" type="button"><svg class="i"><use href="#i-download"/></svg><span data-i18n="h.gift">Banco en GIFT (Moodle)</span></button></div></div>
 </section>
 </main>
@@ -1477,9 +1476,9 @@ const CURR = {
   ]
 };
 
-/* ══ Diccionarios de FamilIA (el español está en el HTML y en el JS; las claves cortas obs.* tienen su español en I18N.es). ══ */
+/* ══ Diccionarios de FamilIA (el español está en el HTML y en el JS). ══ */
 const I18N = {
-  es: {"obs.verbos": "Los 8 resultados de aprendizaje usan verbos no observables («conocer», «entender», «valorar»). La app los opera con preguntas de comprender, aplicar y analizar.", "obs.alineacion": "La guía vincula cada objetivo con una unidad, pero no cada instrumento de evaluación con resultados de aprendizaje concretos; el 70 % de la nota es un examen tipo test.", "obs.carga": "El cronograma suma 112,5 horas (45 dirigidas, 27,5 compartidas, 40 autónomas), el límite inferior de 25 h por ECTS para 4,5 ECTS; el trabajo autónomo es el 36 %.", "obs.promedio": "Regla de promedio: «se pondrá la nota mas alta de las que no promedian» no aclara si el examen teórico (test + casos) es una actividad o dos. La calculadora lo trata como una.", "obs.cortas": "Las «preguntas cortas» se describen como tipo test con penalización, pero los criterios de corrección dicen «Las preguntas cortas se valorarán de 0-10 puntos».", "obs.biblio": "Varias entradas de la bibliografía básica no tienen año ni editorial completa.", "obs.timon": "Foco de esta versión: práctica de recuperación espaciada para los 8 resultados de aprendizaje (el examen es el 70 % de la nota y la guía no prevé práctica autocorregida con feedback antes del examen) y entrevista clínica simulada para la U1, la exposición del caso y el portafolio."},
+  es: {},
   en: {
 "title": "FamilIA · Learning system for Family and Community Medicine",
 "hero.eyebrow": "Family and Community Medicine · 5th year, Degree in Medicine · Miguel Hernández University of Elche",
@@ -1649,7 +1648,6 @@ const I18N = {
 "En la app": "In the app",
 "{0} preguntas (Bloom {1})": "{0} questions (Bloom {1})",
 "Pacientes: {0}": "Patients: {0}",
-"Observaciones sobre la guía": "Observations on the guide",
 "Ruta": "Route",
 "Consulta": "Consultation",
 "Decisiones": "Decisions",
@@ -1691,13 +1689,6 @@ const I18N = {
 "Todo se guarda solo en este navegador. Los pacientes son ficticios: no escribas datos de pacientes reales. Antes del primer envío a tu proveedor de IA ves lo que sale.": "Everything is stored only in this browser. The patients are fictitious: do not write data about real patients. Before the first send to your AI provider you see what goes out.",
 "Límites": "Limitations",
 "Las preguntas y los casos no los ha revisado aún el profesorado. En las preguntas, la opción correcta tiende a ser la más completa: no te fíes de esa pista. La app no demuestra por sí sola que mejore el rendimiento.": "The questions and cases have not yet been reviewed by the teaching staff. In the questions, the correct option tends to be the most complete one: do not rely on that cue. The app does not by itself show that it improves performance.",
-"obs.verbos": "The 8 learning outcomes use non-observable verbs (“know”, “understand”, “appraise”). The app operationalises them with understand, apply and analyse questions.",
-"obs.alineacion": "The guide links each objective to a unit, but not each assessment instrument to specific learning outcomes; 70% of the mark is a multiple-choice exam.",
-"obs.carga": "The schedule adds up to 112.5 hours (45 directed, 27.5 shared, 40 independent), the lower limit of 25 h per ECTS for 4.5 ECTS; independent work is 36%.",
-"obs.promedio": "Averaging rule: “se pondrá la nota mas alta de las que no promedian” does not specify whether the theory exam (test + cases) counts as one activity or two. The calculator treats it as one.",
-"obs.cortas": "The “short questions” are described as multiple-choice questions with a penalty, but the marking criteria say “Las preguntas cortas se valorarán de 0-10 puntos”.",
-"obs.biblio": "Several entries in the basic bibliography lack a year or a complete publisher.",
-"obs.timon": "Focus of this version: spaced retrieval practice for the 8 learning outcomes (the exam is 70% of the mark and the guide does not include self-marked practice with feedback before the exam) and a simulated clinical interview for U1, the case presentation and the portfolio.",
 "s.empezar": "Start",
 "s.ejemplo": "See an example",
 "h.guia": "The course guide",
@@ -1945,7 +1936,6 @@ const I18N = {
 "En la app": "Na app",
 "{0} preguntas (Bloom {1})": "{0} perguntas (Bloom {1})",
 "Pacientes: {0}": "Doentes: {0}",
-"Observaciones sobre la guía": "Observações sobre o guia",
 "Ruta": "Percurso",
 "Consulta": "Consulta",
 "Decisiones": "Decisões",
@@ -1987,13 +1977,6 @@ const I18N = {
 "Todo se guarda solo en este navegador. Los pacientes son ficticios: no escribas datos de pacientes reales. Antes del primer envío a tu proveedor de IA ves lo que sale.": "Tudo é guardado apenas neste navegador. Os doentes são fictícios: não escreva dados de doentes reais. Antes do primeiro envio ao seu fornecedor de IA vê o que sai.",
 "Límites": "Limitações",
 "Las preguntas y los casos no los ha revisado aún el profesorado. En las preguntas, la opción correcta tiende a ser la más completa: no te fíes de esa pista. La app no demuestra por sí sola que mejore el rendimiento.": "As perguntas e os casos ainda não foram revistos pelos docentes. Nas perguntas, a opção correta tende a ser a mais completa: não confie nessa pista. A app não demonstra por si só que melhora o rendimento.",
-"obs.verbos": "Os 8 resultados de aprendizagem usam verbos não observáveis («conhecer», «compreender», «valorizar»). A app operacionaliza-os com perguntas de compreender, aplicar e analisar.",
-"obs.alineacion": "O guia liga cada objetivo a uma unidade, mas não cada instrumento de avaliação a resultados de aprendizagem concretos; 70 % da nota é um exame de escolha múltipla.",
-"obs.carga": "O cronograma soma 112,5 horas (45 dirigidas, 27,5 partilhadas, 40 autónomas), o limite inferior de 25 h por ECTS para 4,5 ECTS; o trabalho autónomo é 36 %.",
-"obs.promedio": "Regra de média: «se pondrá la nota mas alta de las que no promedian» não esclarece se o exame teórico (teste + casos) é uma atividade ou duas. A calculadora considera-o uma.",
-"obs.cortas": "As «perguntas curtas» são descritas como de escolha múltipla com penalização, mas os critérios de correção dizem «Las preguntas cortas se valorarán de 0-10 puntos».",
-"obs.biblio": "Várias entradas da bibliografia básica não têm ano nem editora completa.",
-"obs.timon": "Foco desta versão: prática de recuperação espaçada para os 8 resultados de aprendizagem (o exame é 70 % da nota e o guia não prevê prática autocorrigida com feedback antes do exame) e entrevista clínica simulada para a U1, a apresentação do caso e o portefólio.",
 "s.empezar": "Começar",
 "s.ejemplo": "Ver um exemplo",
 "h.guia": "O guia docente",
@@ -3418,7 +3401,6 @@ $('btnJson').onclick = () => dl('familia_' + S.seud + '.json', JSON.stringify(da
 $('btnBorrar').onclick = () => { if (!confirm(t('Se borrará todo tu progreso de este navegador. ¿Continuar?'))) return; S = {eventos: [], actual: null, cons: null, consultas: [], sim: null, retoSem: '', retoVer: false, notas: {}, seud: S.seud, esEjemplo: false, orales: {}, oral: null}; guardaYa(); pintaProgreso(); toast(t('Progreso borrado')); };
 
 /* ── 7 · guía docente ── */
-const OBS = ['obs.verbos', 'obs.alineacion', 'obs.carga', 'obs.promedio', 'obs.cortas', 'obs.biblio', 'obs.timon'];
 function pintaGuia() {
   const h = CURR.horas;
   $('guiaFicha').innerHTML = `<h3>${esc(t('Ficha (texto de la guía)'))}</h3><div class="table-wrap"><table><tbody>
@@ -3428,7 +3410,6 @@ function pintaGuia() {
     <tr><th>${esc(t('Evaluación'))}</th><td>${CURR.evaluacion.map(e => `${esc(L(e))}: ${e.peso} %`).join('<br>')}</td></tr><tr><th>${esc(t('Guía validada'))}</th><td>${esc(new Date(CURR.validada).toLocaleDateString(locale()))} · ${esc(CURR.cursoAcademico)}</td></tr></tbody></table></div>`;
   $('guiaRA').innerHTML = `<h3>${esc(t('Resultados de aprendizaje, unidades y práctica en la app'))}</h3><div class="table-wrap"><table><thead><tr><th>RA</th><th>${esc(t('Texto literal de la guía'))}</th><th>${esc(t('Unidad'))}</th><th>${esc(t('En la app'))}</th></tr></thead><tbody>${CURR.ra.map(r => { const its = BANCO.filter(q => q.ra === r.id); const cs = CASOS.filter(c => c.ra.includes(r.id)).map(c => L(c.nombre));
     return `<tr><td><b>${r.id}</b></td><td>«${esc(r.lit)}»${LANG !== 'es' ? `<br><small class="muted">${esc(r[LANG])}</small>` : ''}</td><td>${esc(r.u + ' · ' + L(UNI(r.u)))}</td><td>${esc(t('{0} preguntas (Bloom {1})', its.length, [...new Set(its.map(q => q.b))].sort().join(', ')))}${cs.length ? '<br>' + esc(t('Pacientes: {0}', cs.join(', '))) : ''}</td></tr>`; }).join('')}</tbody></table></div>`;
-  $('guiaObs').innerHTML = `<h3>${esc(t('Observaciones sobre la guía'))}</h3><ul class="fa-ul">${OBS.map(k => `<li>${esc(t(k))}</li>`).join('')}</ul>`;
 }
 $('btnGift').onclick = () => dl('familia_banco_' + LANG + '.gift.txt', bancoGIFT(LANG), 'text/plain;charset=utf-8');
 
