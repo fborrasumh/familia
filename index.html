@@ -429,6 +429,11 @@ th{color:#2E4B6B}
 /* contraste AA (texto ≥ 4,5:1) */
 .btn-primary{background:#B23D1A;border-color:#B23D1A;color:#fff}.btn-primary:hover:not(:disabled){background:#962F11;border-color:#962F11}
 .fa-foot p,.sh-step,.sh-lede,.bn-hint,.jstop span,.help{color:#44596E}
+.fa-visitas{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.fa-opciones{display:flex;gap:12px;flex-wrap:wrap;margin:4px 0 12px}.fa-opciones .field{margin:0;flex:1 1 200px}
+.fa-consbar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}#consReloj{font-variant-numeric:tabular-nums}#consReloj.fa-poco{background:#FBE3DA;color:#8E2C10}
+.fa-comp{width:100%}.fa-comp td:first-child{width:28px;font-weight:800;text-align:center}.fa-comp tr.si td:first-child{color:#0B5A4E}.fa-comp tr.parcial td:first-child{color:#7A5200}.fa-comp tr.no td:first-child{color:#8E2C10}.fa-comp th{text-align:left;font:600 14.5px var(--texto);text-transform:none;letter-spacing:0;background:none;color:inherit}
+.fa-sub{background:var(--papel);margin-top:12px}
 </style></head>
 <body>
 <svg style="display:none" aria-hidden="true">
@@ -522,14 +527,15 @@ th{color:#2E4B6B}
       <p class="fa-idea">Construida a partir de la Guía Docente de la asignatura 1960 Medicina Familiar y Comunitaria (curso 2026-2027); su profesorado firma como coautor. Las preguntas y los casos de esta versión están pendientes de revisión por el profesorado.</p></div>
   </div>
   </div>
-  <div class="aviso" style="margin-top:18px" data-i18n="h.revision"><b>Versión 1.0, contenido pendiente de revisión.</b> Las preguntas, los pacientes simulados y sus explicaciones se han redactado para esta app a partir de la guía docente y aún no los ha revisado el profesorado. No son preguntas de examen reales ni sustituyen a la bibliografía ni a la docencia.</div>
+  <div class="aviso" style="margin-top:18px" data-i18n="h.revision2"><b>Versión 2.0, contenido pendiente de revisión.</b> Las preguntas, los pacientes simulados, sus segundas visitas y sus explicaciones se han redactado para esta app a partir de la guía docente y aún no los ha revisado el profesorado. No son preguntas de examen reales ni sustituyen a la bibliografía ni a la docencia.</div>
   <h2 class="sec-title" data-i18n="Cómo funciona">Cómo funciona</h2>
   <div class="journey" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
     <div class="jstop" style="--c:#6B4FD8"><span class="jn">1</span><div class="ji"><svg class="i"><use href="#i-target"/></svg></div><b data-i18n="h.j1b">Ruta adaptativa</b><span data-i18n="h.j1s">Un diagnóstico por resultado de aprendizaje y, después, la pregunta que más te conviene, con el porqué.</span></div>
-    <div class="jstop" style="--c:#E4572E"><span class="jn">2</span><div class="ji"><svg class="i"><use href="#i-chat"/></svg></div><b data-i18n="h.j2b">Consulta simulada</b><span data-i18n="h.j2s">Entrevistas a un paciente hablando o escribiendo; el paciente te responde en voz alta.</span></div>
-    <div class="jstop" style="--c:#1F6FB2"><span class="jn">3</span><div class="ji"><svg class="i"><use href="#i-scale"/></svg></div><b data-i18n="h.j3b">Decisiones</b><span data-i18n="h.j3s">Valores predictivos, NNT y adherencia, con retos que el código corrige.</span></div>
-    <div class="jstop" style="--c:#C98200"><span class="jn">4</span><div class="ji"><svg class="i"><use href="#i-quiz"/></svg></div><b data-i18n="h.j4b">Simulacro</b><span data-i18n="h.j4s">Tipo test con la penalización de la guía (−0,33 por error).</span></div>
-    <div class="jstop" style="--c:#0E8C7A"><span class="jn">5</span><div class="ji"><svg class="i"><use href="#i-check"/></svg></div><b data-i18n="h.j5b">Progreso</b><span data-i18n="h.j5s">Tu dominio por resultado de aprendizaje y una calculadora de la nota final.</span></div>
+    <div class="jstop" style="--c:#E4572E"><span class="jn">2</span><div class="ji"><svg class="i"><use href="#i-chat"/></svg></div><b data-i18n="h.j2b2">Tu cupo de pacientes</b><span data-i18n="h.j2s2">Entrevistas por voz, en la consulta o por teléfono, con cronómetro de ECOE si quieres. Cierras con juicio clínico y plan, y el paciente vuelve semanas después según lo que hiciste.</span></div>
+    <div class="jstop" style="--c:#B0306A"><span class="jn">3</span><div class="ji"><svg class="i"><use href="#i-mic"/></svg></div><b data-i18n="h.j6b">Tutor oral</b><span data-i18n="h.j6s">Explicas en voz alta cómo resolverías una pregunta antes de ver las opciones; el tutor te dice qué falta y te repregunta.</span></div>
+    <div class="jstop" style="--c:#1F6FB2"><span class="jn">4</span><div class="ji"><svg class="i"><use href="#i-scale"/></svg></div><b data-i18n="h.j3b">Decisiones</b><span data-i18n="h.j3s">Valores predictivos, NNT y adherencia, con retos que el código corrige.</span></div>
+    <div class="jstop" style="--c:#C98200"><span class="jn">5</span><div class="ji"><svg class="i"><use href="#i-quiz"/></svg></div><b data-i18n="h.j4b">Simulacro</b><span data-i18n="h.j4s">Tipo test con la penalización de la guía (−0,33 por error).</span></div>
+    <div class="jstop" style="--c:#0E8C7A"><span class="jn">6</span><div class="ji"><svg class="i"><use href="#i-check"/></svg></div><b data-i18n="h.j5b">Progreso</b><span data-i18n="h.j5s">Tu dominio por resultado de aprendizaje y una calculadora de la nota final.</span></div>
   </div>
   <h2 class="sec-title" data-i18n="Dónde va cada cosa">Dónde va cada cosa</h2>
   <div class="zonas"><div class="zona l"><h4 data-i18n="Siempre en tu ordenador">Siempre en tu ordenador</h4><ul data-i18n="h.zl"><li>Tus respuestas, tu progreso y tus consultas, guardados solo en este navegador</li><li>La ruta adaptativa, las correcciones, los cálculos y la cobertura de la entrevista: los hace el código</li><li>Todo funciona sin clave de IA y sin conexión, salvo la IA</li></ul></div>
@@ -540,7 +546,7 @@ th{color:#2E4B6B}
 
 <!-- 1 · RUTA ADAPTATIVA -->
 <section class="screen" data-step="1">
-  <header class="sh" style="--c:#6B4FD8"><div class="sh-ico"><svg class="i"><use href="#i-target"/></svg></div><div><p class="sh-step" data-i18n="h.paso1">Paso 1 de 5</p><h2 data-i18n="h.ruta">Ruta adaptativa</h2><p class="sh-lede" data-i18n="h.ruta.lede">Responde antes de mirar la explicación. La siguiente pregunta la elige el código según tu dominio de cada resultado de aprendizaje y los repasos que te tocan.</p></div></header>
+  <header class="sh" style="--c:#6B4FD8"><div class="sh-ico"><svg class="i"><use href="#i-target"/></svg></div><div><p class="sh-step" data-i18n="p6.1">Paso 1 de 6</p><h2 data-i18n="h.ruta">Ruta adaptativa</h2><p class="sh-lede" data-i18n="h.ruta.lede">Responde antes de mirar la explicación. La siguiente pregunta la elige el código según tu dominio de cada resultado de aprendizaje y los repasos que te tocan.</p></div></header>
   <div class="fa-cols">
     <div class="card" id="rutaCard" aria-live="polite"></div>
     <div class="card" id="rutaDom"></div>
@@ -549,9 +555,13 @@ th{color:#2E4B6B}
 
 <!-- 2 · CONSULTA SIMULADA -->
 <section class="screen" data-step="2">
-  <header class="sh" style="--c:#E4572E"><div class="sh-ico"><svg class="i"><use href="#i-chat"/></svg></div><div><p class="sh-step" data-i18n="h.paso2">Paso 2 de 5</p><h2 data-i18n="h.consulta">Consulta con un paciente simulado</h2><p class="sh-lede" data-i18n="h.consulta.lede">Haz la entrevista clínica como en el centro de salud: saluda, explora con preguntas abiertas, pregunta por sus ideas, preocupaciones y expectativas, resume y acuerda un plan. Al terminar, el código te dice qué fases has cubierto.</p></div></header>
-  <div class="card"><h3 data-i18n="h.elige">Elige paciente</h3><div class="fa-casos" id="casos"></div></div>
+  <header class="sh" style="--c:#E4572E"><div class="sh-ico"><svg class="i"><use href="#i-chat"/></svg></div><div><p class="sh-step" data-i18n="p6.2">Paso 2 de 6</p><h2 data-i18n="h.consulta">Consulta con un paciente simulado</h2><p class="sh-lede" data-i18n="h.consulta.lede">Haz la entrevista clínica como en el centro de salud: saluda, explora con preguntas abiertas, pregunta por sus ideas, preocupaciones y expectativas, resume y acuerda un plan. Al terminar, el código te dice qué fases has cubierto.</p></div></header>
+  <div class="card"><h3 data-i18n="c2.cupo">Tu cupo de pacientes</h3><p class="help" data-i18n="c2.cupo.txt">Como en un centro de salud, tus pacientes vuelven: tras la visita 1, la visita 2 muestra cómo han evolucionado según lo que exploraste y acordaste. Tres de ellos son conversaciones difíciles.</p>
+    <div class="fa-opciones"><div class="field"><label for="selModo" data-i18n="c2.modo">Modalidad</label><select id="selModo"><option value="presencial" data-i18n="c2.pres">En la consulta</option><option value="telefono" data-i18n="c2.tel">Por teléfono</option></select></div>
+    <div class="field"><label for="selTiempo" data-i18n="c2.tiempo">Tiempo (modo ECOE)</label><select id="selTiempo"><option value="0" data-i18n="c2.sinlim">Sin límite</option><option value="420" data-i18n="c2.7">7 minutos (estación de ECOE)</option><option value="600" data-i18n="c2.10">10 minutos (consulta real)</option></select></div></div>
+    <div class="fa-casos" id="casos"></div></div>
   <div class="card" id="consCard">
+    <div class="fa-consbar" id="consBar"></div>
     <div class="fa-chat" id="chat" role="log" aria-live="polite" aria-label="Conversación" data-i18n-attr="aria-label:Conversación"></div>
     <div class="field" style="margin-top:12px"><label for="preg" data-i18n="h.preg">Tu pregunta al paciente</label><textarea id="preg" rows="2" placeholder="Escribe o pulsa el micrófono y habla…" data-i18n-attr="placeholder:h.preg.ph"></textarea></div>
     <div class="actions"><button class="btn btn-ghost" id="btnMic" type="button" aria-pressed="false"><svg class="i"><use href="#i-mic"/></svg><span id="micTxt">Hablar</span></button><button class="btn btn-primary" id="btnEnviar" type="button"><svg class="i"><use href="#i-right"/></svg><span data-i18n="h.enviar">Preguntar</span></button><label class="fa-chk"><input type="checkbox" id="chkVoz" checked> <span data-i18n="h.voz">El paciente responde en voz alta</span></label><label class="fa-chk"><input type="checkbox" id="chkAuto" checked> <span data-i18n="h.auto">Enviar al terminar de hablar</span></label></div>
@@ -561,9 +571,16 @@ th{color:#2E4B6B}
   <div class="card" id="consFb" aria-live="polite"></div>
 </section>
 
-<!-- 3 · LABORATORIO DE DECISIONES -->
+<!-- 3 · TUTOR ORAL -->
 <section class="screen" data-step="3">
-  <header class="sh" style="--c:#1F6FB2"><div class="sh-ico"><svg class="i"><use href="#i-scale"/></svg></div><div><p class="sh-step" data-i18n="h.paso3">Paso 3 de 5</p><h2 data-i18n="h.lab">Laboratorio de decisiones</h2><p class="sh-lede" data-i18n="h.lab.lede">Mueve los valores y observa cómo cambian las conclusiones. Después, resuelve retos: el código calcula la solución y reconoce los errores típicos.</p></div></header>
+  <header class="sh" style="--c:#B0306A"><div class="sh-ico"><svg class="i"><use href="#i-mic"/></svg></div><div><p class="sh-step" data-i18n="p6.3">Paso 3 de 6</p><h2 data-i18n="h.tutor">Tutor oral</h2><p class="sh-lede" data-i18n="h.tutor.lede">Explicar con tus palabras, en voz alta, es una de las formas más eficaces de comprobar si entiendes algo. Explica cómo resolverías la pregunta antes de ver la respuesta; con tu clave, el tutor te dice qué está bien, qué falta y te hace una pregunta de seguimiento, como en un examen oral.</p></div></header>
+  <div class="card" id="tutorSel"></div>
+  <div class="card" id="tutorCard" aria-live="polite"></div>
+</section>
+
+<!-- 4 · LABORATORIO DE DECISIONES -->
+<section class="screen" data-step="4">
+  <header class="sh" style="--c:#1F6FB2"><div class="sh-ico"><svg class="i"><use href="#i-scale"/></svg></div><div><p class="sh-step" data-i18n="p6.4">Paso 4 de 6</p><h2 data-i18n="h.lab">Laboratorio de decisiones</h2><p class="sh-lede" data-i18n="h.lab.lede">Mueve los valores y observa cómo cambian las conclusiones. Después, resuelve retos: el código calcula la solución y reconoce los errores típicos.</p></div></header>
   <div class="grid3">
     <div class="card"><h3 data-i18n="h.bayes">Una prueba diagnóstica</h3>
       <div class="field"><label for="bS"><span data-i18n="h.sens">Sensibilidad</span> <output id="bSo"></output></label><input type="range" id="bS" min="50" max="99" value="90"></div>
@@ -587,14 +604,14 @@ th{color:#2E4B6B}
 </section>
 
 <!-- 4 · SIMULACRO -->
-<section class="screen" data-step="4">
-  <header class="sh" style="--c:#C98200"><div class="sh-ico"><svg class="i"><use href="#i-quiz"/></svg></div><div><p class="sh-step" data-i18n="h.paso4">Paso 4 de 5</p><h2 data-i18n="h.sim">Simulacro de examen</h2><p class="sh-lede" data-i18n="h.sim.lede">Preguntas de todos los resultados de aprendizaje, sin límite de tiempo y con la regla de la guía: 4 opciones, una correcta, −0,33 por error y 0 por respuesta en blanco.</p></div></header>
+<section class="screen" data-step="5">
+  <header class="sh" style="--c:#C98200"><div class="sh-ico"><svg class="i"><use href="#i-quiz"/></svg></div><div><p class="sh-step" data-i18n="p6.5">Paso 5 de 6</p><h2 data-i18n="h.sim">Simulacro de examen</h2><p class="sh-lede" data-i18n="h.sim.lede">Preguntas de todos los resultados de aprendizaje, sin límite de tiempo y con la regla de la guía: 4 opciones, una correcta, −0,33 por error y 0 por respuesta en blanco.</p></div></header>
   <div class="card" id="simCard"></div>
 </section>
 
 <!-- 5 · PROGRESO -->
-<section class="screen" data-step="5">
-  <header class="sh" style="--c:#0E8C7A"><div class="sh-ico"><svg class="i"><use href="#i-check"/></svg></div><div><p class="sh-step" data-i18n="h.paso5">Paso 5 de 5</p><h2 data-i18n="h.prog">Tu progreso</h2><p class="sh-lede" data-i18n="h.prog.lede">El dominio es la probabilidad estimada de acertar una pregunta de aplicación de cada resultado de aprendizaje. Es una estimación del modelo, no una nota.</p></div></header>
+<section class="screen" data-step="6">
+  <header class="sh" style="--c:#0E8C7A"><div class="sh-ico"><svg class="i"><use href="#i-check"/></svg></div><div><p class="sh-step" data-i18n="p6.6">Paso 6 de 6</p><h2 data-i18n="h.prog">Tu progreso</h2><p class="sh-lede" data-i18n="h.prog.lede">El dominio es la probabilidad estimada de acertar una pregunta de aplicación de cada resultado de aprendizaje. Es una estimación del modelo, no una nota.</p></div></header>
   <div class="card" id="progDom"></div>
   <div class="card"><h3 data-i18n="h.calc">Calculadora de la nota final (regla de la guía)</h3>
     <div class="grid5"><div class="field"><label for="fTest" data-i18n="h.fTest">Test (60 %)</label><input type="number" id="fTest" min="0" max="10" step="0.1"></div><div class="field"><label for="fCasos" data-i18n="h.fCasos">Casos tipo test (10 %)</label><input type="number" id="fCasos" min="0" max="10" step="0.1"></div><div class="field"><label for="fTutor" data-i18n="h.fTutor">Tutor (10 %)</label><input type="number" id="fTutor" min="0" max="10" step="0.1"></div><div class="field"><label for="fCaso" data-i18n="h.fCaso">Caso clínico (10 %)</label><input type="number" id="fCaso" min="0" max="10" step="0.1"></div><div class="field"><label for="fPort" data-i18n="h.fPort">Portafolio (10 %)</label><input type="number" id="fPort" min="0" max="10" step="0.1"></div></div>
@@ -605,7 +622,7 @@ th{color:#2E4B6B}
 </section>
 
 <!-- 6 · GUÍA DOCENTE (sección fuera del recorrido) -->
-<section class="screen" data-step="6">
+<section class="screen" data-step="7">
   <header class="sh" style="--c:#2E4B6B"><div class="sh-ico"><svg class="i"><use href="#i-book"/></svg></div><div><p class="sh-step" data-i18n="h.hub">Sección</p><h2 data-i18n="h.guia">La guía docente</h2><p class="sh-lede" data-i18n="h.guia.lede">Lo que dice la guía (texto literal) y cómo se relaciona con esta app. Para el profesorado: exportar el banco de preguntas a Moodle.</p></div></header>
   <div class="card" id="guiaFicha"></div>
   <div class="card" id="guiaRA"></div>
@@ -1603,7 +1620,7 @@ const I18N = {
 "sin explorar": "not explored",
 "Simulacros": "Mock exams",
 "Informe de progreso": "Progress report",
-"El dominio es una estimación del modelo a partir de tus respuestas, no una nota. Contenido de la v1.0 pendiente de revisión por el profesorado.": "Mastery is an estimate from the model based on your answers, not a mark. v1.0 content pending review by the teaching staff.",
+"El dominio es una estimación del modelo a partir de tus respuestas, no una nota. Contenido de la v2.0 pendiente de revisión por el profesorado.": "Mastery is an estimate from the model based on your answers, not a mark. v2.0 content pending review by the teaching staff.",
 "Aún no hay respuestas": "There are no answers yet",
 "fecha": "date",
 "pregunta": "question",
@@ -1899,7 +1916,7 @@ const I18N = {
 "sin explorar": "por explorar",
 "Simulacros": "Simulações",
 "Informe de progreso": "Relatório de progresso",
-"El dominio es una estimación del modelo a partir de tus respuestas, no una nota. Contenido de la v1.0 pendiente de revisión por el profesorado.": "O domínio é uma estimativa do modelo a partir das suas respostas, não uma nota. Conteúdo da v1.0 pendente de revisão pelos docentes.",
+"El dominio es una estimación del modelo a partir de tus respuestas, no una nota. Contenido de la v2.0 pendiente de revisión por el profesorado.": "O domínio é uma estimativa do modelo a partir das suas respostas, não uma nota. Conteúdo da v2.0 pendente de revisão pelos docentes.",
 "Aún no hay respuestas": "Ainda não há respostas",
 "fecha": "data",
 "pregunta": "pergunta",
@@ -2056,6 +2073,201 @@ const I18N = {
 "s.enviar": "Enviar"
 }
 };
+
+/* ══ FamilIA 2.0 · textos nuevos en inglés y portugués (se fusionan con I18N). ══ */
+const I18N2 = {
+  en: {
+"1 explicación hecha": "1 explanation done",
+"{0} explicaciones hechas": "{0} explanations done",
+"Antes de ver el análisis, escribe o dicta tu juicio clínico y el plan que propones. El código buscará los elementos clave; es orientativo.": "Before seeing the analysis, write or dictate your clinical judgement and the plan you propose. The code will look for the key elements; it is only a guide.",
+"Calculado por el código a partir de tus preguntas: orienta tu práctica, no es una nota. Una pregunta formulada de forma poco habitual puede no reconocerse.": "Calculated by the code from your questions: it guides your practice, it is not a mark. A question phrased in an unusual way may not be recognised.",
+"Al terminar, escribes o dictas tu juicio clínico y tu plan. El código busca los elementos clave del caso por palabras clave: es orientativo y no es una nota. Junto con la entrevista, da la lista de competencias tipo ECOE.": "At the end, you write or dictate your clinical judgement and your plan. The code looks for the key elements of the case by keywords: it is only a guide and not a mark. Together with the interview, it produces the OSCE-style competence checklist.",
+"Comentario del tutor (IA)": "Tutor's comment (AI)",
+"Comparar con la respuesta": "Compare with the answer",
+"Competencias de la entrevista (lista de verificación tipo ECOE)": "Interview competences (OSCE-style checklist)",
+"Comprobar y ver el análisis": "Check and see the analysis",
+"Con cronómetro, la consulta termina sola al acabarse el tiempo (7 minutos, como una estación de ECOE, o 10, como una consulta real). En la consulta telefónica el paciente no te ve ni puedes explorarle: todo depende de las preguntas.": "With the timer on, the consultation ends by itself when time runs out (7 minutes, like an OSCE station, or 10, like a real consultation). In a telephone consultation the patient cannot see you and you cannot examine them: everything depends on your questions.",
+"Consulta presencial": "Face-to-face consultation",
+"Consulta telefónica": "Telephone consultation",
+"Conversación difícil: cambiar un hábito": "Difficult conversation: changing a habit",
+"Conversación difícil: malas noticias": "Difficult conversation: bad news",
+"Conversación difícil: paciente con acompañante": "Difficult conversation: patient with a companion",
+"Dictar": "Dictate",
+"El plan cuenta tanto si lo escribiste como si se lo propusiste al paciente durante la consulta.": "The plan counts whether you wrote it down or proposed it to the patient during the consultation.",
+"En la visita 1 exploraste lo esencial y acordaste un plan que funcionó.": "In visit 1 you explored the essentials and agreed a plan that worked.",
+"En la visita 1 no exploraste: {0}.": "In visit 1 you did not explore: {0}.",
+"En parte": "Partly",
+"Enviar respuesta": "Send answer",
+"Escribe al menos el juicio clínico o el plan.": "Write at least the clinical judgement or the plan.",
+"Explica en voz alta antes de ver la respuesta.": "Explain out loud before seeing the answer.",
+"Explica primero tu razonamiento: es lo que fija el aprendizaje.": "Explain your reasoning first: that is what fixes the learning.",
+"Explicar en voz alta": "Explain out loud",
+"Explicas en voz alta cómo resolverías una pregunta del banco antes de ver las opciones. Sin clave, comparas con la respuesta de referencia; con clave, la IA te dice qué está bien y qué falta, citando tus palabras (el código comprueba cada cita), y te hace una pregunta de seguimiento. No pone notas.": "You explain out loud how you would solve a question from the bank before seeing the options. Without a key, you compare with the reference answer; with a key, the AI tells you what is right and what is missing, quoting your words (the code checks every quote), and asks a follow-up question. It does not give marks.",
+"Feedback de la IA": "AI feedback",
+"Juicio clínico": "Clinical judgement",
+"Juicio clínico (qué le pasa y por qué)": "Clinical judgement (what is wrong and why)",
+"Juicio clínico y plan": "Clinical judgement and plan",
+"La visita 2 se desbloquea al terminar la visita 1.": "Visit 2 unlocks when you finish visit 1.",
+"Lo que está bien": "What is right",
+"Lo que falta o hay que precisar": "What is missing or needs to be more precise",
+"Mi cupo y segunda visita": "My patient list and second visit",
+"Modo ECOE y consulta telefónica": "OSCE mode and telephone consultation",
+"No": "No",
+"No acordaste ninguno de estos elementos del plan: {0}.": "You did not agree any of these plan elements: {0}.",
+"Plan": "Plan",
+"Plan (qué harías y qué acordarías con el paciente)": "Plan (what you would do and agree with the patient)",
+"Por qué ha evolucionado así": "Why things turned out this way",
+"Por qué ha evolucionado bien": "Why things went well",
+"Pregunta de seguimiento del tribunal": "Examiner's follow-up question",
+"Repetir la visita 1": "Repeat visit 1",
+"Repetir la visita 2": "Repeat visit 2",
+"Responder en voz alta": "Answer out loud",
+"Respuesta de referencia": "Reference answer",
+"Resultado de aprendizaje": "Learning outcome",
+"Se acabó el tiempo de la estación. Completa el juicio clínico y el plan.": "Station time is up. Complete the clinical judgement and the plan.",
+"Siguiente explicación": "Next explanation",
+"Siguiente: tutor oral": "Next: oral tutor",
+"Sin clave de IA, compara tú mismo tu explicación con la de referencia.": "Without an AI key, compare your explanation with the reference one yourself.",
+"Sin mirar opciones: explica en voz alta (o escribe) cómo lo resolverías y por qué, como si se lo contaras a un compañero o al tribunal de un examen oral.": "Without looking at options: explain out loud (or write) how you would solve it and why, as if you were telling a classmate or an oral exam panel.",
+"Sí": "Yes",
+"Tiempo restante: {0}": "Time left: {0}",
+"Tiempo: {0}": "Time: {0}",
+"Tras la visita 1, el paciente vuelve semanas después. Cómo vuelve lo decide el código, no la IA: depende de si exploraste los temas clave del caso y acordaste algún elemento esencial del plan (escrito en el cierre o dicho al paciente). El análisis te explica por qué ha evolucionado así.": "After visit 1, the patient returns weeks later. How they return is decided by the code, not the AI: it depends on whether you explored the key topics of the case and agreed an essential element of the plan (written in the closing or said to the patient). The analysis explains why things turned out that way.",
+"Tu explicación": "Your explanation",
+"Tu juicio clínico y tu plan": "Your clinical judgement and your plan",
+"Tu respuesta": "Your answer",
+"Tu valoración: {0}.": "Your self-assessment: {0}.",
+"Tutor oral": "Oral tutor",
+"Ver cómo vuelve en la visita 2": "See how they return in visit 2",
+"Ver el análisis sin juicio ni plan": "See the analysis without judgement or plan",
+"Visita 1": "Visit 1",
+"Visita 1 hecha: {0} de {1} temas.": "Visit 1 done: {0} of {1} topics.",
+"Visita 2 (seguimiento)": "Visit 2 (follow-up)",
+"Visita 2: vuelve semanas después": "Visit 2: returns weeks later",
+"conseguido": "achieved",
+"elementos del plan: {0}": "plan elements: {0}",
+"en parte": "partly",
+"explicaciones orales": "oral explanations",
+"la incluía": "it included it",
+"no la incluía": "it did not include it",
+"pendiente": "pending",
+"segundas visitas": "second visits",
+"¿Tu explicación incluía la idea clave?": "Did your explanation include the key idea?",
+"c2.cupo": "Your patient list",
+"c2.cupo.txt": "As in a health centre, your patients come back: after visit 1, visit 2 shows how they have progressed depending on what you explored and agreed. Three of them are difficult conversations.",
+"c2.modo": "Setting",
+"c2.pres": "In the surgery",
+"c2.tel": "By telephone",
+"c2.tiempo": "Time (OSCE mode)",
+"c2.sinlim": "No limit",
+"c2.7": "7 minutes (OSCE station)",
+"c2.10": "10 minutes (real consultation)",
+"h.j2b2": "Your patient list",
+"h.j2s2": "Voice interviews, face to face or by phone, with an OSCE timer if you like. You close with a clinical judgement and plan, and the patient returns weeks later depending on what you did.",
+"h.j6b": "Oral tutor",
+"h.j6s": "You explain out loud how you would solve a question before seeing the options; the tutor tells you what is missing and asks a follow-up.",
+"h.revision2": "<b>Version 2.0, content pending review.</b> The questions, the simulated patients, their second visits and their explanations were written for this app from the course guide and have not yet been reviewed by the teaching staff. They are not real exam questions and do not replace the reading list or teaching.",
+"h.tutor": "Oral tutor",
+"h.tutor.lede": "Explaining something in your own words, out loud, is one of the most effective ways to check whether you understand it. Explain how you would solve the question before seeing the answer; with your key, the tutor tells you what is right, what is missing and asks a follow-up question, as in an oral exam.",
+"p6.1": "Step 1 of 6", "p6.2": "Step 2 of 6", "p6.3": "Step 3 of 6", "p6.4": "Step 4 of 6", "p6.5": "Step 5 of 6", "p6.6": "Step 6 of 6"
+  },
+  pt: {
+"1 explicación hecha": "1 explicação feita",
+"{0} explicaciones hechas": "{0} explicações feitas",
+"Antes de ver el análisis, escribe o dicta tu juicio clínico y el plan que propones. El código buscará los elementos clave; es orientativo.": "Antes de ver a análise, escreva ou dite o seu juízo clínico e o plano que propõe. O código procurará os elementos-chave; é orientativo.",
+"Calculado por el código a partir de tus preguntas: orienta tu práctica, no es una nota. Una pregunta formulada de forma poco habitual puede no reconocerse.": "Calculado pelo código a partir das suas perguntas: orienta a sua prática, não é uma nota. Uma pergunta formulada de forma pouco habitual pode não ser reconhecida.",
+"Al terminar, escribes o dictas tu juicio clínico y tu plan. El código busca los elementos clave del caso por palabras clave: es orientativo y no es una nota. Junto con la entrevista, da la lista de competencias tipo ECOE.": "No fim, escreve ou dita o seu juízo clínico e o seu plano. O código procura os elementos-chave do caso por palavras-chave: é orientativo e não é uma nota. Juntamente com a entrevista, dá a lista de competências tipo OSCE.",
+"Comentario del tutor (IA)": "Comentário do tutor (IA)",
+"Comparar con la respuesta": "Comparar com a resposta",
+"Competencias de la entrevista (lista de verificación tipo ECOE)": "Competências da entrevista (lista de verificação tipo OSCE)",
+"Comprobar y ver el análisis": "Verificar e ver a análise",
+"Con cronómetro, la consulta termina sola al acabarse el tiempo (7 minutos, como una estación de ECOE, o 10, como una consulta real). En la consulta telefónica el paciente no te ve ni puedes explorarle: todo depende de las preguntas.": "Com cronómetro, a consulta termina sozinha quando acaba o tempo (7 minutos, como uma estação de OSCE, ou 10, como uma consulta real). Na consulta telefónica o doente não o vê nem o pode examinar: tudo depende das perguntas.",
+"Consulta presencial": "Consulta presencial",
+"Consulta telefónica": "Consulta telefónica",
+"Conversación difícil: cambiar un hábito": "Conversa difícil: mudar um hábito",
+"Conversación difícil: malas noticias": "Conversa difícil: más notícias",
+"Conversación difícil: paciente con acompañante": "Conversa difícil: doente com acompanhante",
+"Dictar": "Ditar",
+"El plan cuenta tanto si lo escribiste como si se lo propusiste al paciente durante la consulta.": "O plano conta tanto se o escreveu como se o propôs ao doente durante a consulta.",
+"En la visita 1 exploraste lo esencial y acordaste un plan que funcionó.": "Na visita 1 explorou o essencial e combinou um plano que funcionou.",
+"En la visita 1 no exploraste: {0}.": "Na visita 1 não explorou: {0}.",
+"En parte": "Em parte",
+"Enviar respuesta": "Enviar resposta",
+"Escribe al menos el juicio clínico o el plan.": "Escreva pelo menos o juízo clínico ou o plano.",
+"Explica en voz alta antes de ver la respuesta.": "Explique em voz alta antes de ver a resposta.",
+"Explica primero tu razonamiento: es lo que fija el aprendizaje.": "Explique primeiro o seu raciocínio: é isso que fixa a aprendizagem.",
+"Explicar en voz alta": "Explicar em voz alta",
+"Explicas en voz alta cómo resolverías una pregunta del banco antes de ver las opciones. Sin clave, comparas con la respuesta de referencia; con clave, la IA te dice qué está bien y qué falta, citando tus palabras (el código comprueba cada cita), y te hace una pregunta de seguimiento. No pone notas.": "Explica em voz alta como resolveria uma pergunta do banco antes de ver as opções. Sem chave, compara com a resposta de referência; com chave, a IA diz-lhe o que está bem e o que falta, citando as suas palavras (o código verifica cada citação), e faz-lhe uma pergunta de seguimento. Não dá notas.",
+"Feedback de la IA": "Feedback da IA",
+"Juicio clínico": "Juízo clínico",
+"Juicio clínico (qué le pasa y por qué)": "Juízo clínico (o que tem e porquê)",
+"Juicio clínico y plan": "Juízo clínico e plano",
+"La visita 2 se desbloquea al terminar la visita 1.": "A visita 2 desbloqueia-se ao terminar a visita 1.",
+"Lo que está bien": "O que está bem",
+"Lo que falta o hay que precisar": "O que falta ou é preciso precisar",
+"Mi cupo y segunda visita": "A minha lista de utentes e segunda visita",
+"Modo ECOE y consulta telefónica": "Modo OSCE e consulta telefónica",
+"No": "Não",
+"No acordaste ninguno de estos elementos del plan: {0}.": "Não combinou nenhum destes elementos do plano: {0}.",
+"Plan": "Plano",
+"Plan (qué harías y qué acordarías con el paciente)": "Plano (o que faria e combinaria com o doente)",
+"Por qué ha evolucionado así": "Porque evoluiu assim",
+"Por qué ha evolucionado bien": "Porque evoluiu bem",
+"Pregunta de seguimiento del tribunal": "Pergunta de seguimento do júri",
+"Repetir la visita 1": "Repetir a visita 1",
+"Repetir la visita 2": "Repetir a visita 2",
+"Responder en voz alta": "Responder em voz alta",
+"Respuesta de referencia": "Resposta de referência",
+"Resultado de aprendizaje": "Resultado de aprendizagem",
+"Se acabó el tiempo de la estación. Completa el juicio clínico y el plan.": "Acabou o tempo da estação. Complete o juízo clínico e o plano.",
+"Siguiente explicación": "Explicação seguinte",
+"Siguiente: tutor oral": "Seguinte: tutor oral",
+"Sin clave de IA, compara tú mismo tu explicación con la de referencia.": "Sem chave de IA, compare você mesmo a sua explicação com a de referência.",
+"Sin mirar opciones: explica en voz alta (o escribe) cómo lo resolverías y por qué, como si se lo contaras a un compañero o al tribunal de un examen oral.": "Sem olhar para as opções: explique em voz alta (ou escreva) como o resolveria e porquê, como se o contasse a um colega ou ao júri de um exame oral.",
+"Sí": "Sim",
+"Tiempo restante: {0}": "Tempo restante: {0}",
+"Tiempo: {0}": "Tempo: {0}",
+"Tras la visita 1, el paciente vuelve semanas después. Cómo vuelve lo decide el código, no la IA: depende de si exploraste los temas clave del caso y acordaste algún elemento esencial del plan (escrito en el cierre o dicho al paciente). El análisis te explica por qué ha evolucionado así.": "Depois da visita 1, o doente volta semanas mais tarde. Como volta é decidido pelo código, não pela IA: depende de ter explorado os temas-chave do caso e combinado algum elemento essencial do plano (escrito no fecho ou dito ao doente). A análise explica porque evoluiu assim.",
+"Tu explicación": "A sua explicação",
+"Tu juicio clínico y tu plan": "O seu juízo clínico e o seu plano",
+"Tu respuesta": "A sua resposta",
+"Tu valoración: {0}.": "A sua autoavaliação: {0}.",
+"Tutor oral": "Tutor oral",
+"Ver cómo vuelve en la visita 2": "Ver como volta na visita 2",
+"Ver el análisis sin juicio ni plan": "Ver a análise sem juízo nem plano",
+"Visita 1": "Visita 1",
+"Visita 1 hecha: {0} de {1} temas.": "Visita 1 feita: {0} de {1} temas.",
+"Visita 2 (seguimiento)": "Visita 2 (seguimento)",
+"Visita 2: vuelve semanas después": "Visita 2: volta semanas depois",
+"conseguido": "conseguido",
+"elementos del plan: {0}": "elementos do plano: {0}",
+"en parte": "em parte",
+"explicaciones orales": "explicações orais",
+"la incluía": "incluía-a",
+"no la incluía": "não a incluía",
+"pendiente": "pendente",
+"segundas visitas": "segundas visitas",
+"¿Tu explicación incluía la idea clave?": "A sua explicação incluía a ideia-chave?",
+"c2.cupo": "A sua lista de utentes",
+"c2.cupo.txt": "Como num centro de saúde, os seus doentes voltam: depois da visita 1, a visita 2 mostra como evoluíram consoante o que explorou e combinou. Três deles são conversas difíceis.",
+"c2.modo": "Modalidade",
+"c2.pres": "No consultório",
+"c2.tel": "Por telefone",
+"c2.tiempo": "Tempo (modo OSCE)",
+"c2.sinlim": "Sem limite",
+"c2.7": "7 minutos (estação de OSCE)",
+"c2.10": "10 minutos (consulta real)",
+"h.j2b2": "A sua lista de utentes",
+"h.j2s2": "Entrevistas por voz, no consultório ou por telefone, com cronómetro de OSCE se quiser. Fecha com juízo clínico e plano, e o doente volta semanas depois consoante o que fez.",
+"h.j6b": "Tutor oral",
+"h.j6s": "Explica em voz alta como resolveria uma pergunta antes de ver as opções; o tutor diz-lhe o que falta e volta a perguntar.",
+"h.revision2": "<b>Versão 2.0, conteúdo pendente de revisão.</b> As perguntas, os doentes simulados, as suas segundas visitas e as suas explicações foram redigidos para esta app a partir do guia docente e ainda não foram revistos pelos docentes. Não são perguntas de exame reais nem substituem a bibliografia nem a docência.",
+"h.tutor": "Tutor oral",
+"h.tutor.lede": "Explicar com as suas palavras, em voz alta, é uma das formas mais eficazes de verificar se entende algo. Explique como resolveria a pergunta antes de ver a resposta; com a sua chave, o tutor diz-lhe o que está bem, o que falta e faz-lhe uma pergunta de seguimento, como num exame oral.",
+"p6.1": "Passo 1 de 6", "p6.2": "Passo 2 de 6", "p6.3": "Passo 3 de 6", "p6.4": "Passo 4 de 6", "p6.5": "Passo 5 de 6", "p6.6": "Passo 6 de 6"
+  }
+};
+Object.assign(I18N.en, I18N2.en); Object.assign(I18N.pt, I18N2.pt);
 
 /* ══ Banco de ítems. Cada ítem: id, ra (resultado de aprendizaje), b (Bloom: 1 recordar · 2 comprender · 3 aplicar · 4 analizar),
    caso (true = pregunta sobre caso clínico), c (índice de la opción correcta) y el texto en es/en/pt: q (enunciado), o (4 opciones), e (explicación).
@@ -2343,6 +2555,213 @@ const DEMO = {caso: 'carmen', q: {
   en: ['Good morning, I am a medical student. What brings you here today?', 'How long have you had high blood pressure?', 'Have you noticed any dizziness or breathlessness?', 'Which tablets do you have and how do you take them?', 'Do you smoke or exercise?', 'Is there anything that worries you in particular?', 'So you often forget the night tablet, is that right?'],
   pt: ['Bom dia, sou estudante de Medicina. O que a traz cá hoje?', 'Desde quando tem a tensão alta?', 'Tem notado tonturas ou falta de ar?', 'Que comprimidos tem e como os toma?', 'Fuma ou faz exercício?', 'Há alguma coisa que a preocupe em especial?', 'Então, se bem entendi, esquece-se muitas vezes do comprimido da noite.']}};
 
+/* ══ FamilIA 2.0 · casos nuevos (conversaciones difíciles), cierre clínico, segunda visita («Mi cupo») y competencias.
+   Personas FICTICIAS creadas para esta app. PENDIENTE DE REVISIÓN por el profesorado. ══ */
+CASOS.push(
+{id: 'lucia', ra: ['06', '04'], edad: 38, voz: 'f', tipo: 'motivacional',
+  nombre: {es: 'Lucía', en: 'Lucía', pt: 'Lúcia'},
+  entrada: {es: 'Lucía, 38 años, administrativa. Viene a por un certificado para apuntarse al gimnasio.', en: 'Lucía, 38, office worker. Comes for a certificate to join a gym.', pt: 'Lúcia, 38 anos, administrativa. Vem buscar um atestado para se inscrever no ginásio.'},
+  prohibidas: ['tabaquismo', 'dependencia', 'motivacional', 'contemplacion', 'epoc', 'smoking addiction', 'dependence', 'motivational', 'contemplation', 'copd', 'tabagismo', 'dependencia', 'motivacional', 'contemplacao', 'dpoc'],
+  r: {
+    es: {saludo: 'Hola, buenas. Es rápido, ¿eh?, solo necesito un papel.', motivo: 'Me quiero apuntar a un gimnasio y me piden un certificado de que puedo hacer ejercicio. Y ya que estoy… últimamente me ahogo un poco subiendo las escaleras de la oficina.', cronologia: 'Lo de las escaleras será desde el invierno. Antes subía los tres pisos sin pensarlo.', sintomas: 'Algo de tos por las mañanas, sin más. Dolor en el pecho no, ni palpitaciones. Solo que me canso antes.', antecedentes: 'Nada importante. Asma de pequeña, que se me quitó. Alergias, ninguna.', medicacion: 'No tomo nada, solo la píldora anticonceptiva, desde hace años.', habitos: 'Fumo, sí… unos quince al día. Empecé con dieciséis. Lo he dejado dos veces; la última aguanté tres meses. Café, mucho, y alguna copa los sábados.', familia: 'Vivo con mi pareja, que también fuma, y tengo una niña de seis años. Trabajo en una gestoría; en los descansos salimos todos a fumar.', ideas: 'Lo del ahogo será que estoy en baja forma, por eso lo del gimnasio. Bueno… y el tabaco, ya lo sé, no me lo diga.', preocupaciones: 'Mi niña me dice que huelo a tabaco y el otro día me escondió el paquete. Eso me tocó. Y mi padre fumaba y acabó con oxígeno en casa.', expectativas: 'El certificado. Y… si me dice cómo dejarlo sin ponerme de los nervios, a lo mejor. La última vez engordé y volví a fumar.', resumen: 'Sí, más o menos es eso. Dicho así…', plan: 'Vale, me lo pienso en serio. Si me ayuda con los nervios y con no engordar, igual pongo una fecha.', seguimiento: 'De acuerdo, pido cita para dentro de unas semanas y lo hablamos.'},
+    en: {saludo: "Hi there. This'll be quick, right? I just need a form.", motivo: "I want to join a gym and they're asking for a certificate saying I can exercise. And while I'm here… lately I get a bit out of breath going up the stairs at the office.", cronologia: 'The stairs thing has been since the winter. I used to go up the three floors without thinking.', sintomas: "A bit of a cough in the mornings, that's all. No chest pain, no palpitations. I just get tired sooner.", antecedentes: "Nothing important. Asthma as a child, which went away. No allergies.", medicacion: "I don't take anything, just the contraceptive pill, for years now.", habitos: "Yes, I smoke… about fifteen a day. I started at sixteen. I've quit twice; the last time I lasted three months. Lots of coffee, and the odd drink on Saturdays.", familia: 'I live with my partner, who smokes too, and I have a six-year-old daughter. I work in an accountancy office; on breaks we all go out for a smoke.', ideas: "The breathlessness must be because I'm out of shape, that's why the gym. Well… and the smoking, I know, don't tell me.", preocupaciones: "My little girl says I smell of smoke and the other day she hid my packet. That got to me. And my dad smoked and ended up on oxygen at home.", expectativas: "The certificate. And… if you can tell me how to quit without getting on edge, maybe. Last time I put on weight and started again.", resumen: "Yes, that's more or less it. Put like that…", plan: "OK, I'll think about it seriously. If you help me with the nerves and not putting on weight, I might set a date.", seguimiento: "All right, I'll book an appointment for a few weeks' time and we'll talk about it."},
+    pt: {saludo: 'Olá, boa tarde. É rápido, não é? Só preciso de um papel.', motivo: 'Quero inscrever-me num ginásio e pedem-me um atestado de que posso fazer exercício. E já agora… ultimamente fico com falta de ar a subir as escadas do escritório.', cronologia: 'Isso das escadas deve ser desde o inverno. Antes subia os três andares sem pensar.', sintomas: 'Alguma tosse de manhã, mais nada. Dor no peito não, nem palpitações. Só que me canso mais depressa.', antecedentes: 'Nada de importante. Asma em pequena, que passou. Alergias, nenhuma.', medicacion: 'Não tomo nada, só a pílula, há anos.', habitos: 'Fumo, sim… uns quinze por dia. Comecei aos dezasseis. Já deixei duas vezes; da última aguentei três meses. Café, muito, e um copo ao sábado.', familia: 'Vivo com o meu companheiro, que também fuma, e tenho uma filha de seis anos. Trabalho num gabinete de contabilidade; nos intervalos saímos todos para fumar.', ideas: 'A falta de ar deve ser por estar fora de forma, por isso o ginásio. Bem… e o tabaco, eu sei, não me diga.', preocupaciones: 'A minha filha diz que cheiro a tabaco e no outro dia escondeu-me o maço. Isso tocou-me. E o meu pai fumava e acabou com oxigénio em casa.', expectativas: 'O atestado. E… se me disser como deixar sem ficar nervosa, talvez. Da última vez engordei e voltei a fumar.', resumen: 'Sim, é mais ou menos isso. Dito assim…', plan: 'Está bem, vou pensar a sério. Se me ajudar com os nervos e a não engordar, se calhar marco uma data.', seguimiento: 'De acordo, marco consulta para daqui a umas semanas e falamos.'}},
+  docente: {
+    es: ['La demanda (un certificado) abre una oportunidad para intervenir sobre el tabaco: consejo breve y, si hay disposición, una entrevista motivacional.', 'Explorar la ambivalencia sin sermonear: su hija y la historia de su padre son motivos propios para cambiar; el miedo a engordar y la ansiedad son barreras que hay que trabajar con ella.', 'Toma un anticonceptivo combinado, tiene más de 35 años y fuma 15 o más cigarrillos al día: esa combinación contraindica el anticonceptivo combinado y obliga a revisar el método.', 'La disnea de esfuerzo en una fumadora merece valoración (exploración y, según el caso, espirometría) antes de firmar el certificado sin más.'],
+    en: ['The request (a certificate) opens an opportunity to address smoking: brief advice and, if she is ready, a motivational interview.', 'Explore ambivalence without lecturing: her daughter and her father’s story are her own reasons to change; fear of weight gain and anxiety are barriers to work on with her.', 'She takes a combined contraceptive, is over 35 and smokes 15 or more cigarettes a day: this combination contraindicates the combined pill and means the method must be reviewed.', 'Exertional breathlessness in a smoker deserves assessment (examination and, where appropriate, spirometry) before simply signing the certificate.'],
+    pt: ['O pedido (um atestado) abre uma oportunidade para intervir sobre o tabaco: conselho breve e, se houver disponibilidade, uma entrevista motivacional.', 'Explorar a ambivalência sem sermões: a filha e a história do pai são motivos próprios para mudar; o medo de engordar e a ansiedade são barreiras a trabalhar com ela.', 'Toma um contracetivo combinado, tem mais de 35 anos e fuma 15 ou mais cigarros por dia: esta combinação contraindica o contracetivo combinado e obriga a rever o método.', 'A dispneia de esforço numa fumadora merece avaliação (exame físico e, conforme o caso, espirometria) antes de assinar o atestado sem mais.']}},
+{id: 'manuel', ra: ['05', '07'], edad: 81, voz: 'm', tipo: 'acompanante',
+  nombre: {es: 'Manuel (con su hija Elena)', en: 'Manuel (with his daughter Elena)', pt: 'Manuel (com a filha Elena)'},
+  entrada: {es: 'Manuel, 81 años, viene con su hija Elena. Motivo en la agenda: «revisar las pastillas».', en: 'Manuel, 81, comes with his daughter Elena. Reason in the schedule: “review his tablets”.', pt: 'Manuel, 81 anos, vem com a filha Elena. Motivo na agenda: «rever os comprimidos».'},
+  prohibidas: ['polifarmacia', 'polimedicado', 'hipotension', 'ortostatica', 'deprescripcion', 'iatrogenia', 'polypharmacy', 'hypotension', 'orthostatic', 'deprescribing', 'iatrogenic', 'polimedicacao', 'hipotensao', 'ortostatica', 'desprescricao', 'iatrogenia'],
+  r: {
+    es: {saludo: 'Buenos días. Esta es mi hija, Elena, que es la que se entera de todo.', motivo: 'Elena: Venimos porque mi padre se mareó al levantarse de la cama y se cayó hace diez días. No se hizo nada, pero toma tantas pastillas que ya no sabemos si alguna le sienta mal.', cronologia: 'Elena: Los mareos son de hace unos dos meses, desde que en el hospital le subieron la pastilla de la tensión y le añadieron otra para orinar.', sintomas: 'Me mareo sobre todo al ponerme de pie, como si se me fuera la cabeza. Por la noche me levanto tres o cuatro veces al baño. Me duele la rodilla y a veces el estómago.', antecedentes: 'Tengo la tensión, el azúcar, la próstata y el corazón, que un día se me aceleró. Y la artrosis de la rodilla.', medicacion: 'Elena: Son once pastillas al día; le preparo yo el pastillero. Dos para la tensión, una para orinar, una para la próstata, la del azúcar, un anticoagulante, la del estómago, el ibuprofeno para la rodilla, una para dormir desde que murió mi madre, la del colesterol y la vitamina D. Manuel: Yo me tomo lo que me dan.', habitos: 'No fumo desde hace veinte años. Un vasito de vino en la comida. Andar, poco: desde la caída me da miedo salir solo.', familia: 'Elena: Vive solo desde que murió mi madre, hace un año. Yo vivo a dos calles y paso todos los días. Manuel: No quiero ser una carga para nadie.', ideas: 'Será la edad, ¿no? A los ochenta ya se sabe. Elena: Yo creo que son tantas pastillas.', preocupaciones: 'Caerme otra vez y acabar en una residencia. Eso no. Elena: A mí me preocupa que se caiga estando solo y que nadie se entere.', expectativas: 'Elena: Que le quite las que sobren. Manuel: Pero la de dormir no me la quite, que sin ella no pego ojo.', resumen: 'Sí, eso es. Elena: Lo ha resumido mejor que yo.', plan: 'Si me lo explica así, de una en una, me parece bien. Elena: Yo me encargo del pastillero.', seguimiento: 'De acuerdo. Volvemos cuando nos diga y, si se marea más, llamamos.'},
+    en: {saludo: "Good morning. This is my daughter, Elena; she's the one who keeps track of everything.", motivo: "Elena: We've come because my father got dizzy getting out of bed and fell ten days ago. He didn't hurt himself, but he takes so many tablets that we no longer know if one of them disagrees with him.", cronologia: 'Elena: The dizziness started about two months ago, when the hospital increased his blood pressure tablet and added another one to make him pass water.', sintomas: 'I get dizzy mostly when I stand up, as if my head was going. At night I get up three or four times to go to the toilet. My knee hurts and sometimes my stomach.', antecedentes: 'I have blood pressure, sugar, my prostate and my heart, which raced one day. And arthritis in my knee.', medicacion: "Elena: It's eleven tablets a day; I fill his pill organiser. Two for blood pressure, one to pass water, one for the prostate, the one for sugar, a blood thinner, the stomach one, ibuprofen for his knee, one to sleep since my mother died, the cholesterol one and vitamin D. Manuel: I take whatever they give me.", habitos: "I gave up smoking twenty years ago. A small glass of wine with lunch. Walking, not much: since the fall I'm afraid to go out alone.", familia: "Elena: He has lived alone since my mother died a year ago. I live two streets away and drop in every day. Manuel: I don't want to be a burden to anyone.", ideas: "It's my age, isn't it? At eighty, you know. Elena: I think it's all those tablets.", preocupaciones: "Falling again and ending up in a care home. Not that. Elena: What worries me is that he falls when he's alone and nobody knows.", expectativas: "Elena: For you to take away the ones he doesn't need. Manuel: But don't take the sleeping one, without it I can't sleep a wink.", resumen: "Yes, that's it. Elena: You've put it better than I did.", plan: "If you explain it like that, one at a time, that's fine with me. Elena: I'll look after the pill organiser.", seguimiento: "All right. We'll come back when you say and, if he gets dizzier, we'll ring."},
+    pt: {saludo: 'Bom dia. Esta é a minha filha, Elena, que é quem sabe de tudo.', motivo: 'Elena: Viemos porque o meu pai ficou tonto ao levantar-se da cama e caiu há dez dias. Não se magoou, mas toma tantos comprimidos que já não sabemos se algum lhe faz mal.', cronologia: 'Elena: As tonturas começaram há uns dois meses, desde que no hospital lhe aumentaram o comprimido da tensão e lhe juntaram outro para urinar.', sintomas: 'Fico tonto sobretudo quando me ponho de pé, como se a cabeça me fugisse. À noite levanto-me três ou quatro vezes para ir à casa de banho. Dói-me o joelho e às vezes o estômago.', antecedentes: 'Tenho a tensão, o açúcar, a próstata e o coração, que um dia disparou. E a artrose do joelho.', medicacion: 'Elena: São onze comprimidos por dia; sou eu que preparo a caixa. Dois para a tensão, um para urinar, um para a próstata, o do açúcar, um anticoagulante, o do estômago, o ibuprofeno para o joelho, um para dormir desde que a minha mãe morreu, o do colesterol e a vitamina D. Manuel: Eu tomo o que me dão.', habitos: 'Deixei de fumar há vinte anos. Um copinho de vinho ao almoço. Andar, pouco: desde a queda tenho medo de sair sozinho.', familia: 'Elena: Vive sozinho desde que a minha mãe morreu, há um ano. Eu moro a duas ruas e passo lá todos os dias. Manuel: Não quero ser um peso para ninguém.', ideas: 'Deve ser da idade, não é? Aos oitenta já se sabe. Elena: Eu acho que são tantos comprimidos.', preocupaciones: 'Cair outra vez e acabar num lar. Isso não. Elena: A mim preocupa-me que caia estando sozinho e ninguém saiba.', expectativas: 'Elena: Que lhe tire os que estão a mais. Manuel: Mas o de dormir não mo tire, que sem ele não prego olho.', resumen: 'Sim, é isso. Elena: Resumiu melhor do que eu.', plan: 'Se mo explicar assim, um de cada vez, parece-me bem. Elena: Eu trato da caixa dos comprimidos.', seguimiento: 'De acordo. Voltamos quando nos disser e, se ficar mais tonto, telefonamos.'}},
+  docente: {
+    es: ['Una caída con mareo al incorporarse en un anciano con once fármacos obliga a revisar la medicación: varios pueden bajar la tensión al ponerse de pie (antihipertensivos, diurético, el fármaco de la próstata) y la pastilla para dormir aumenta el riesgo de caídas.', 'Hay combinaciones de riesgo: el ibuprofeno con un anticoagulante aumenta el riesgo de sangrado (y puede empeorar la tensión y la función renal).', 'Medir la tensión tumbado y de pie orienta el diagnóstico. La deprescripción se negocia de una en una, explicando el porqué y empezando por lo que más riesgo tiene; la pastilla para dormir se retira poco a poco y contando con él.', 'Con acompañante, hay que dar la palabra al paciente y explorar su propio miedo (perder la independencia), no solo el de la familia.'],
+    en: ['A fall with dizziness on standing in an older man taking eleven drugs calls for a medication review: several can lower blood pressure on standing (antihypertensives, diuretic, the prostate drug) and the sleeping tablet increases the risk of falls.', 'There are risky combinations: ibuprofen with an anticoagulant increases the risk of bleeding (and can worsen blood pressure and kidney function).', 'Measuring blood pressure lying and standing guides the diagnosis. Deprescribing is negotiated one drug at a time, explaining why and starting with the riskiest; the sleeping tablet is tapered gradually and with his agreement.', 'With a companion present, give the patient a voice and explore his own fear (losing independence), not only the family’s.'],
+    pt: ['Uma queda com tontura ao levantar-se num idoso com onze fármacos obriga a rever a medicação: vários podem baixar a tensão ao pôr-se de pé (anti-hipertensores, diurético, o fármaco da próstata) e o comprimido para dormir aumenta o risco de quedas.', 'Há combinações de risco: o ibuprofeno com um anticoagulante aumenta o risco de hemorragia (e pode agravar a tensão e a função renal).', 'Medir a tensão deitado e de pé orienta o diagnóstico. A desprescrição negoceia-se um fármaco de cada vez, explicando o porquê e começando pelo de maior risco; o comprimido para dormir retira-se aos poucos e com a concordância dele.', 'Com acompanhante, é preciso dar a palavra ao doente e explorar o seu próprio medo (perder a independência), não só o da família.']}},
+{id: 'pilar', ra: ['08', '04'], edad: 67, voz: 'f', tipo: 'malasnoticias',
+  nombre: {es: 'Pilar', en: 'Pilar', pt: 'Pilar'},
+  entrada: {es: 'Pilar, 67 años. Hace una semana el oncólogo le dijo que su cáncer de colon se ha extendido al hígado. Pide cita contigo «para hablar».', en: 'Pilar, 67. A week ago her oncologist told her that her bowel cancer has spread to the liver. She books an appointment with you “to talk”.', pt: 'Pilar, 67 anos. Há uma semana o oncologista disse-lhe que o cancro do cólon se estendeu ao fígado. Marca consulta consigo «para falar».'},
+  prohibidas: ['paliativos', 'paliativo', 'terminal', 'metastasis', 'pronostico', 'supervivencia', 'sedacion', 'morfina', 'opioides', 'palliative', 'metastases', 'prognosis', 'survival', 'sedation', 'morphine', 'opioids', 'paliativos', 'metastases', 'prognostico', 'sobrevivencia', 'sedacao', 'opioides'],
+  r: {
+    es: {saludo: 'Hola. Gracias por verme, de verdad. Con usted me entiendo mejor.', motivo: 'Necesitaba hablar con alguien que me conozca. El oncólogo me dijo muchas cosas y yo me quedé con la mitad.', cronologia: 'Me operaron del colon hace dos años y me dieron la quimio. Estaba bien. Hace un mes empecé con dolor aquí, en el costado derecho, y me hicieron el escáner.', sintomas: 'El dolor del costado, que va y viene; con el paracetamol se me calma a ratos. Como poco, he perdido peso y estoy muy cansada. Por las noches me cuesta dormir, de tanto pensar.', antecedentes: 'Lo del colon. Y la tensión, que la llevo bien.', medicacion: 'Paracetamol cuando me duele y la pastilla de la tensión. El oncólogo me habló de otra quimio, pero no me quedó claro para qué sería.', habitos: 'No fumo ni bebo. Antes caminaba todos los días; ahora no tengo fuerzas.', familia: 'Vivo con mi marido, Andrés, que está delicado del corazón. Tengo dos hijos: la mayor vive aquí y el pequeño en Alemania. Al pequeño todavía no le he dicho nada.', ideas: 'Por cómo me miraba el oncólogo… yo creo que esto ya no se cura. Pero nadie me lo ha dicho así, claro.', preocupaciones: 'Tener dolor al final. Ser una carga para Andrés, que no está para cuidar a nadie. Y no sé cómo decírselo a mi hijo.', expectativas: 'Que me diga la verdad, sin rodeos pero con cariño. Y saber qué va a pasar y si me podré quedar en mi casa.', resumen: 'Sí… así es. Me alivia que alguien lo ponga en orden.', plan: 'Me parece bien. Saber que estará usted y que puedo llamar me quita un peso.', seguimiento: 'De acuerdo. La próxima vez vendré con mi hija.'},
+    en: {saludo: 'Hello. Thank you for seeing me, really. I understand things better with you.', motivo: 'I needed to talk to someone who knows me. The oncologist told me a lot of things and I only took in half.', cronologia: 'I had bowel surgery two years ago and then chemo. I was fine. A month ago I started having pain here, on my right side, and they did the scan.', sintomas: "The pain in my side comes and goes; paracetamol eases it for a while. I'm eating little, I've lost weight and I'm very tired. At night I find it hard to sleep, with so much thinking.", antecedentes: 'The bowel. And blood pressure, which is under control.', medicacion: "Paracetamol when it hurts and the blood pressure tablet. The oncologist mentioned more chemo, but I wasn't clear what it would be for.", habitos: "I don't smoke or drink. I used to walk every day; now I don't have the strength.", familia: "I live with my husband, Andrés, who has a weak heart. I have two children: the elder lives here and the younger in Germany. I haven't told the younger one anything yet.", ideas: "From the way the oncologist looked at me… I think this can't be cured any more. But nobody has said it like that, of course.", preocupaciones: "Being in pain at the end. Being a burden to Andrés, who is in no state to look after anyone. And I don't know how to tell my son.", expectativas: "For you to tell me the truth, plainly but kindly. And to know what will happen and whether I can stay at home.", resumen: "Yes… that's it. It's a relief that someone puts it in order.", plan: "That sounds good. Knowing you'll be there and that I can call takes a weight off me.", seguimiento: "All right. Next time I'll come with my daughter."},
+    pt: {saludo: 'Olá. Obrigada por me receber, a sério. Consigo entendo-me melhor.', motivo: 'Precisava de falar com alguém que me conhece. O oncologista disse-me muitas coisas e eu fiquei com metade.', cronologia: 'Fui operada ao cólon há dois anos e fiz quimioterapia. Estava bem. Há um mês comecei com dor aqui, do lado direito, e fizeram-me a TAC.', sintomas: 'A dor do lado, que vai e vem; com o paracetamol acalma por uns tempos. Como pouco, perdi peso e estou muito cansada. À noite custa-me dormir, de tanto pensar.', antecedentes: 'Isto do cólon. E a tensão, que está controlada.', medicacion: 'Paracetamol quando me dói e o comprimido da tensão. O oncologista falou-me de outra quimioterapia, mas não percebi bem para quê.', habitos: 'Não fumo nem bebo. Antes caminhava todos os dias; agora não tenho forças.', familia: 'Vivo com o meu marido, o Andrés, que é fraco do coração. Tenho dois filhos: a mais velha vive cá e o mais novo na Alemanha. Ao mais novo ainda não disse nada.', ideas: 'Pela maneira como o oncologista olhava para mim… acho que isto já não tem cura. Mas ninguém mo disse assim, claro.', preocupaciones: 'Ter dores no fim. Ser um peso para o Andrés, que não está em condições de cuidar de ninguém. E não sei como dizer ao meu filho.', expectativas: 'Que me diga a verdade, sem rodeios mas com carinho. E saber o que vai acontecer e se poderei ficar em casa.', resumen: 'Sim… é isso. Alivia-me que alguém ponha isto em ordem.', plan: 'Parece-me bem. Saber que vai estar aí e que posso telefonar tira-me um peso de cima.', seguimiento: 'De acordo. Da próxima vez venho com a minha filha.'}},
+  docente: {
+    es: ['Antes de informar, averigua qué sabe y qué quiere saber la paciente (protocolos SPIKES o EPICEE): ella ya intuye la gravedad y pide la verdad con cariño.', 'La información se da de forma gradual, con lenguaje sencillo, dejando silencios y comprobando lo entendido; la esperanza se reorienta (control de síntomas, estar en casa), no se elimina.', 'Hay necesidades concretas que abordar: dolor, cansancio, pérdida de apetito e insomnio, y la planificación de los cuidados en el domicilio con el programa de atención paliativa.', 'La familia forma parte del plan: un cuidador principal frágil (su marido) y un hijo que aún no lo sabe.'],
+    en: ['Before giving information, find out what the patient knows and wants to know (SPIKES protocol): she already senses how serious it is and asks for the truth, kindly.', 'Information is given gradually, in plain language, leaving silences and checking understanding; hope is redirected (symptom control, being at home), not removed.', 'There are concrete needs: pain, tiredness, loss of appetite and insomnia, and planning care at home with the palliative care programme.', 'The family is part of the plan: a frail main carer (her husband) and a son who does not know yet.'],
+    pt: ['Antes de informar, descubra o que a doente sabe e o que quer saber (protocolo SPIKES): ela já intui a gravidade e pede a verdade com carinho.', 'A informação dá-se de forma gradual, com linguagem simples, deixando silêncios e confirmando o que foi entendido; a esperança reorienta-se (controlo de sintomas, estar em casa), não se elimina.', 'Há necessidades concretas a abordar: dor, cansaço, perda de apetite e insónia, e o planeamento dos cuidados no domicílio com o programa de cuidados paliativos.', 'A família faz parte do plano: um cuidador principal frágil (o marido) e um filho que ainda não sabe.']}}
+);
+
+/* ── cierre clínico: juicio y plan del estudiante. El código busca cada elemento por palabras clave (orientativo). ──
+   hip = elementos del juicio clínico; plan = elementos del plan. Las claves se comparan como en TEMAS (texto normalizado). */
+const CIERRE = {
+  carmen: {
+    hip: [
+      {id: 'hta', es: 'Hipertensión mal controlada', en: 'Poorly controlled hypertension', pt: 'Hipertensão mal controlada', k: {es: ['hipertens', 'hta', 'tension alta', 'mal control'], en: ['hypertens', 'blood pressure', 'poorly controlled', 'uncontrolled'], pt: ['hipertens', 'tensao alta', 'mal controlad']}},
+      {id: 'adherencia', es: 'Falta de adherencia (olvidos de la dosis de la noche)', en: 'Poor adherence (missed night dose)', pt: 'Falta de adesão (esquecimentos da dose da noite)', k: {es: ['adherencia', 'olvid', 'cumplimiento', 'incumpl', 'no se la toma', 'no la toma'], en: ['adherence', 'forget', 'forgot', 'missed', 'compliance', 'non adherent'], pt: ['adesao', 'esquec', 'cumprimento', 'incumpr']}},
+      {id: 'efecto', es: 'Abandono de un fármaco por efecto adverso (edemas)', en: 'A drug stopped because of an adverse effect (oedema)', pt: 'Abandono de um fármaco por efeito adverso (edemas)', k: {es: ['edema', 'tobillo', 'hinch', 'efecto adverso', 'efecto secundario', 'efectos secundarios'], en: ['oedema', 'edema', 'ankle', 'swelling', 'swollen', 'side effect', 'adverse'], pt: ['edema', 'tornozel', 'inchac', 'inchad', 'efeito adverso', 'efeito secundario', 'efeitos secundarios']}}],
+    plan: [
+      {id: 'confirmar', es: 'Confirmar las cifras fuera de la consulta (AMPA o MAPA)', en: 'Confirm readings outside the office (home or ambulatory monitoring)', pt: 'Confirmar os valores fora do consultório (AMPA ou MAPA)', k: {es: ['ampa', 'mapa', 'en casa', 'domicilio', 'automedida', 'tomas de tension', 'medidas'], en: ['home blood pressure', 'home monitoring', 'ambulatory', 'at home', 'readings'], pt: ['ampa', 'mapa', 'em casa', 'domicilio', 'medicoes', 'automedicao']}},
+      {id: 'simplificar', es: 'Simplificar la pauta o asociarla a una rutina', en: 'Simplify the regimen or link it to a routine', pt: 'Simplificar o esquema ou associá-lo a uma rotina', k: {es: ['simplific', 'una sola', 'combinad', 'rutina', 'pastillero', 'alarma', 'una vez al dia', 'todo por la manana', 'todas por la manana'], en: ['simplif', 'single pill', 'combination', 'routine', 'pill organiser', 'pill box', 'reminder', 'alarm', 'once a day', 'once daily', 'all in the morning'], pt: ['simplific', 'um so', 'combinad', 'rotina', 'caixa', 'alarme', 'uma vez por dia', 'tudo de manha']}},
+      {id: 'estilo', es: 'Reducir la sal y aumentar la actividad física', en: 'Reduce salt and increase physical activity', pt: 'Reduzir o sal e aumentar a atividade física', k: {es: ['sal ', 'caminar', 'andar', 'ejercicio', 'dieta', 'actividad fisica'], en: ['salt', 'walk', 'exercise', 'diet', 'physical activity'], pt: ['sal ', 'caminhar', 'andar', 'exercicio', 'dieta', 'atividade fisica']}},
+      {id: 'seguimiento', es: 'Revisión programada', en: 'Scheduled review', pt: 'Revisão marcada', k: {es: ['revision', 'volver', 'vuelva', 'cita', 'control', 'seguimiento', 'semanas'], en: ['review', 'come back', 'appointment', 'follow up', 'follow-up', 'weeks'], pt: ['revisao', 'voltar', 'volte', 'consulta', 'controlo', 'seguimento', 'semanas']}}]},
+  antonio: {
+    hip: [
+      {id: 'iras', es: 'Infección respiratoria aguda, probablemente vírica', en: 'Acute respiratory infection, probably viral', pt: 'Infeção respiratória aguda, provavelmente viral', k: {es: ['infeccion respiratoria', 'catarro', 'resfriado', 'bronquitis', 'viric', 'viral', 'virus', 'vias respiratorias', 'vias altas'], en: ['respiratory infection', 'cold', 'bronchitis', 'viral', 'virus', 'upper respiratory', 'urti'], pt: ['infecao respiratoria', 'constipac', 'gripe', 'bronquite', 'viric', 'viral', 'virus', 'vias respiratorias']}},
+      {id: 'sinalarma', es: 'Sin signos de gravedad (sin disnea, fiebre alta ni dolor torácico)', en: 'No red flags (no breathlessness, high fever or chest pain)', pt: 'Sem sinais de gravidade (sem dispneia, febre alta nem dor torácica)', k: {es: ['sin signos', 'sin datos de alarma', 'sin fiebre', 'no fiebre', 'sin disnea', 'no disnea', 'leve', 'sin gravedad', 'sin alarma'], en: ['no red flag', 'no warning sign', 'no fever', 'no high fever', 'no breathless', 'mild', 'no signs of'], pt: ['sem sinais', 'sem febre', 'sem dispneia', 'ligeir', 'sem gravidade', 'sem alarme']}},
+      {id: 'fumador', es: 'Fumador: oportunidad de intervención', en: 'Smoker: opportunity to intervene', pt: 'Fumador: oportunidade de intervenção', k: {es: ['fumador', 'tabaq', 'tabaco', 'fuma'], en: ['smoker', 'smoking', 'tobacco'], pt: ['fumador', 'tabag', 'tabaco', 'fuma']}}],
+    plan: [
+      {id: 'sintomatico', es: 'Tratamiento sintomático, sin antibiótico, explicando la evolución esperada', en: 'Symptomatic treatment without antibiotics, explaining the expected course', pt: 'Tratamento sintomático, sem antibiótico, explicando a evolução esperada', k: {es: ['sin antibiot', 'no necesita antibiot', 'no antibiot', 'antibiotico no', 'sintomat', 'paracetamol', 'ibuprofeno', 'liquidos', 'miel'], en: ['no antibiotic', 'without antibiotic', "doesn't need antibiotic", 'not need an antibiotic', 'symptomatic', 'paracetamol', 'ibuprofen', 'fluids', 'honey'], pt: ['sem antibiot', 'nao precisa de antibiot', 'nao antibiot', 'sintomat', 'paracetamol', 'ibuprofeno', 'liquidos', 'mel ']}},
+      {id: 'seguridad', es: 'Red de seguridad: cuándo volver', en: 'Safety-netting: when to come back', pt: 'Rede de segurança: quando voltar', k: {es: ['si empeora', 'si tiene fiebre', 'si nota', 'si se ahoga', 'si no mejora', 'vuelva', 'signos de alarma', 'volver'], en: ['if it gets worse', 'if you get worse', 'if you have fever', 'if you notice', 'if you get short', 'if not better', 'come back', 'warning signs'], pt: ['se piorar', 'se tiver febre', 'se notar', 'se tiver falta de ar', 'se nao melhorar', 'volte', 'sinais de alarme', 'voltar']}},
+      {id: 'tabaco', es: 'Consejo breve para dejar de fumar', en: 'Brief advice to stop smoking', pt: 'Conselho breve para deixar de fumar', k: {es: ['dejar de fumar', 'tabaco', 'fumar', 'deshabitu'], en: ['stop smoking', 'quit smoking', 'quitting', 'tobacco', 'smoking'], pt: ['deixar de fumar', 'tabaco', 'fumar', 'cessacao']}},
+      {id: 'trabajo', es: 'Abordar el trabajo (baja si hace falta)', en: 'Address work (sick leave if needed)', pt: 'Abordar o trabalho (baixa se for preciso)', k: {es: ['baja', 'trabaj', 'incapacidad'], en: ['sick leave', 'sick note', 'work', 'time off'], pt: ['baixa', 'trabalh', 'incapacidade']}}]},
+  rosa: {
+    hip: [
+      {id: 'cuidadora', es: 'Agotamiento de la persona cuidadora', en: 'Carer exhaustion', pt: 'Esgotamento da pessoa cuidadora', k: {es: ['sobrecarga', 'cuidador', 'cuidadora', 'agotamiento', 'claudicacion', 'estres', 'cansancio'], en: ['carer', 'caregiver', 'burden', 'burnout', 'exhaust', 'strain', 'stress'], pt: ['sobrecarga', 'cuidador', 'cuidadora', 'esgotamento', 'exaustao', 'stress', 'cansaco']}},
+      {id: 'insomnio', es: 'Insomnio secundario a la situación (no primario)', en: 'Insomnia secondary to the situation (not primary)', pt: 'Insónia secundária à situação (não primária)', k: {es: ['insomnio', 'sueno', 'dormir'], en: ['insomnia', 'sleep'], pt: ['insonia', 'sono', 'dormir']}},
+      {id: 'madre', es: 'La madre también necesita valoración (caídas, medicación)', en: 'The mother also needs assessment (falls, medication)', pt: 'A mãe também precisa de avaliação (quedas, medicação)', k: {es: ['madre', 'caidas', 'caida', 'polimedic', 'fragil'], en: ['mother', 'falls', 'fall ', 'frail', 'polypharmacy'], pt: ['mae', 'quedas', 'queda', 'polimedic', 'fragil']}}],
+    plan: [
+      {id: 'recursos', es: 'Activar recursos: enfermería, trabajo social, centro de día, dependencia', en: 'Activate resources: nursing, social work, day centre, long-term care support', pt: 'Ativar recursos: enfermagem, serviço social, centro de dia, apoio à dependência', k: {es: ['trabajo social', 'trabajador social', 'trabajadora social', 'enfermer', 'dependencia', 'respiro', 'centro de dia', 'ayuda a domicilio', 'recursos', 'asociacion'], en: ['social work', 'social worker', 'nurse', 'nursing', 'respite', 'day centre', 'day center', 'home help', 'resources', 'support group'], pt: ['servico social', 'assistente social', 'enfermag', 'enfermeir', 'dependencia', 'descanso do cuidador', 'centro de dia', 'apoio domiciliario', 'recursos', 'associacao']}},
+      {id: 'familia', es: 'Implicar a la familia en el reparto de los cuidados', en: 'Involve the family in sharing the care', pt: 'Envolver a família na partilha dos cuidados', k: {es: ['hermano', 'familia', 'repartir', 'reparto', 'compartir'], en: ['brother', 'family', 'share', 'sharing'], pt: ['irmao', 'familia', 'partilhar', 'dividir']}},
+      {id: 'sueno', es: 'Medidas para el sueño sin usar los fármacos de su madre', en: 'Sleep measures without using her mother’s drugs', pt: 'Medidas para o sono sem usar os fármacos da mãe', k: {es: ['higiene del sueno', 'cafe', 'pastillas de su madre', 'pastilla de su madre', 'benzodiacep', 'hipnotic'], en: ['sleep hygiene', 'coffee', 'caffeine', "mother's tablets", "mother's sleeping", 'benzodiazep', 'hypnotic'], pt: ['higiene do sono', 'cafe', 'comprimidos da mae', 'comprimido da mae', 'benzodiazep', 'hipnotic']}},
+      {id: 'valorarmadre', es: 'Valorar a la madre (caídas y medicación), por ejemplo en el domicilio', en: 'Assess the mother (falls and medication), e.g. at home', pt: 'Avaliar a mãe (quedas e medicação), por exemplo no domicílio', k: {es: ['valorar a su madre', 'ver a su madre', 'visita a domicilio', 'visita domiciliaria', 'domicilio', 'medicacion de su madre', 'caidas'], en: ['assess your mother', 'see your mother', 'home visit', 'at home', "mother's medication", 'falls'], pt: ['avaliar a sua mae', 'ver a sua mae', 'visita domiciliaria', 'domicilio', 'medicacao da sua mae', 'quedas']}}]},
+  lucia: {
+    hip: [
+      {id: 'tabaco', es: 'Fumadora con ambivalencia: oportunidad de cambio', en: 'Smoker with ambivalence: opportunity for change', pt: 'Fumadora com ambivalência: oportunidade de mudança', k: {es: ['tabaq', 'fumador', 'tabaco', 'cigarr', 'nicotin', 'fuma'], en: ['smok', 'tobacco', 'cigarette', 'nicotine'], pt: ['tabag', 'fumador', 'tabaco', 'cigarr', 'nicotin', 'fuma']}},
+      {id: 'disnea', es: 'Disnea de esfuerzo que hay que estudiar', en: 'Exertional breathlessness that needs assessment', pt: 'Dispneia de esforço que é preciso estudar', k: {es: ['disnea', 'ahogo', 'epoc', 'espirometr', 'asma', 'pulmon', 'falta de aire'], en: ['breathless', 'dyspnoea', 'dyspnea', 'copd', 'spirometr', 'asthma', 'lung'], pt: ['dispneia', 'falta de ar', 'dpoc', 'espirometr', 'asma', 'pulmao']}},
+      {id: 'aco', es: 'Anticonceptivo combinado contraindicado (más de 35 años y 15 o más cigarrillos al día)', en: 'Combined contraceptive contraindicated (over 35 and 15+ cigarettes a day)', pt: 'Contracetivo combinado contraindicado (mais de 35 anos e 15 ou mais cigarros por dia)', k: {es: ['anticoncep', 'pildora', 'contraindic'], en: ['contracept', 'the pill', 'contraindicat'], pt: ['contracet', 'pilula', 'contraindic']}}],
+    plan: [
+      {id: 'cesacion', es: 'Ofrecer ayuda para dejar de fumar (fecha, tratamiento y seguimiento)', en: 'Offer help to stop smoking (quit date, treatment and follow-up)', pt: 'Oferecer ajuda para deixar de fumar (data, tratamento e seguimento)', k: {es: ['dejar de fumar', 'deshabitu', 'vareniclina', 'citisin', 'parche', 'sustitutiv', 'bupropion', 'poner una fecha', 'dia d', 'cesacion'], en: ['stop smoking', 'quit smoking', 'quit date', 'varenicline', 'cytisin', 'patch', 'nicotine replacement', 'bupropion', 'cessation'], pt: ['deixar de fumar', 'cessacao', 'vareniclina', 'citisin', 'adesivo', 'substitut', 'bupropiona', 'marcar uma data', 'dia d']}},
+      {id: 'espiro', es: 'Valorar la disnea (exploración y espirometría)', en: 'Assess the breathlessness (examination and spirometry)', pt: 'Avaliar a dispneia (exame físico e espirometria)', k: {es: ['espirometr', 'explor', 'auscult', 'pruebas', 'radiograf', 'saturac'], en: ['spirometr', 'examin', 'listen to your chest', 'auscultat', 'tests', 'x ray', 'oxygen saturation'], pt: ['espirometr', 'exame', 'auscult', 'examinar', 'analises', 'radiograf', 'saturac']}},
+      {id: 'metodo', es: 'Cambiar el método anticonceptivo', en: 'Change the contraceptive method', pt: 'Mudar o método contracetivo', k: {es: ['metodo', 'anticoncep', 'progestag', 'diu', 'cambiar la pildora', 'cambiar de pildora', 'preservativo'], en: ['method', 'contracept', 'progestogen', 'iud', 'coil', 'change the pill', 'condom'], pt: ['metodo', 'contracet', 'progestativ', 'diu', 'mudar a pilula', 'mudar de pilula', 'preservativo']}},
+      {id: 'certificado', es: 'Firmar el certificado tras valorarla', en: 'Sign the certificate after assessing her', pt: 'Assinar o atestado depois de a avaliar', k: {es: ['certificado', 'gimnasio'], en: ['certificate', 'gym'], pt: ['atestado', 'ginasio']}}]},
+  manuel: {
+    hip: [
+      {id: 'ortostatismo', es: 'Caída por mareo al incorporarse (probable hipotensión ortostática)', en: 'Fall due to dizziness on standing (probable orthostatic hypotension)', pt: 'Queda por tontura ao levantar-se (provável hipotensão ortostática)', k: {es: ['ortostat', 'hipotension', 'al levantarse', 'al incorporarse', 'ponerse de pie', 'caida', 'caidas'], en: ['orthostat', 'postural', 'hypotension', 'on standing', 'standing up', 'fall'], pt: ['ortostat', 'hipotensao', 'ao levantar', 'por de pe', 'queda', 'quedas']}},
+      {id: 'farmacos', es: 'Causa probablemente farmacológica (polimedicación)', en: 'Probably drug-related (polypharmacy)', pt: 'Causa provavelmente farmacológica (polimedicação)', k: {es: ['polimedic', 'polifarmac', 'farmac', 'medicacion', 'medicamento', 'iatrogen', 'pastillas'], en: ['polypharmacy', 'drug', 'medication', 'medicine', 'iatrogenic', 'tablets'], pt: ['polimedic', 'polifarmac', 'farmac', 'medicacao', 'medicamento', 'iatrogen', 'comprimidos']}},
+      {id: 'aine', es: 'Combinación de riesgo: AINE con anticoagulante', en: 'Risky combination: NSAID with anticoagulant', pt: 'Combinação de risco: AINE com anticoagulante', k: {es: ['ibuprofeno', 'aine', 'antiinflamator', 'sangrado', 'hemorrag'], en: ['ibuprofen', 'nsaid', 'anti inflammator', 'bleeding', 'haemorrhag', 'hemorrhag'], pt: ['ibuprofeno', 'aine', 'anti inflamat', 'hemorrag', 'sangramento']}}],
+    plan: [
+      {id: 'tadepie', es: 'Medir la tensión tumbado y de pie', en: 'Measure blood pressure lying and standing', pt: 'Medir a tensão deitado e de pé', k: {es: ['tumbado y de pie', 'tumbado', 'de pie', 'ortostat', 'decubito', 'bipedestacion'], en: ['lying and standing', 'lying down', 'standing', 'orthostatic', 'postural'], pt: ['deitado e de pe', 'deitado', 'de pe', 'ortostat', 'decubito']}},
+      {id: 'retirarAine', es: 'Retirar el ibuprofeno (alternativas: paracetamol, medidas locales)', en: 'Stop the ibuprofen (alternatives: paracetamol, local measures)', pt: 'Retirar o ibuprofeno (alternativas: paracetamol, medidas locais)', k: {es: ['retirar el ibuprofeno', 'quitar el ibuprofeno', 'suspender el ibuprofeno', 'dejar el ibuprofeno', 'sin ibuprofeno', 'paracetamol'], en: ['stop the ibuprofen', 'stop ibuprofen', 'stopping the ibuprofen', 'no more ibuprofen', 'paracetamol'], pt: ['retirar o ibuprofeno', 'tirar o ibuprofeno', 'suspender o ibuprofeno', 'deixar o ibuprofeno', 'sem ibuprofeno', 'paracetamol']}},
+      {id: 'dormir', es: 'Retirada gradual de la pastilla para dormir, pactada con él', en: 'Gradual withdrawal of the sleeping tablet, agreed with him', pt: 'Retirada gradual do comprimido para dormir, combinada com ele', k: {es: ['poco a poco', 'gradual', 'progresiv', 'pastilla para dormir', 'benzodiacep', 'higiene del sueno'], en: ['gradually', 'gradual', 'taper', 'slowly', 'sleeping tablet', 'sleeping pill', 'benzodiazep', 'sleep hygiene'], pt: ['aos poucos', 'gradual', 'progressiv', 'comprimido para dormir', 'benzodiazep', 'higiene do sono']}},
+      {id: 'antihta', es: 'Revisar los fármacos que bajan la tensión (antihipertensivos, diurético, próstata)', en: 'Review the drugs that lower blood pressure (antihypertensives, diuretic, prostate)', pt: 'Rever os fármacos que baixam a tensão (anti-hipertensores, diurético, próstata)', k: {es: ['bajar la dosis', 'reducir la dosis', 'diuretico', 'antihipertens', 'pastillas de la tension', 'pastilla de la tension', 'prostata', 'pastilla para orinar'], en: ['lower the dose', 'reduce the dose', 'diuretic', 'antihypertens', 'blood pressure tablet', 'prostate', 'water tablet'], pt: ['baixar a dose', 'reduzir a dose', 'diuretico', 'anti hipertens', 'comprimido da tensao', 'comprimidos da tensao', 'prostata', 'comprimido para urinar']}},
+      {id: 'seguimiento', es: 'Revisión próxima y red de seguridad', en: 'Early review and safety-netting', pt: 'Revisão próxima e rede de segurança', k: {es: ['revision', 'volver', 'vuelvan', 'cita', 'seguimiento', 'control', 'si se marea'], en: ['review', 'come back', 'appointment', 'follow up', 'follow-up', 'if he gets dizz'], pt: ['revisao', 'voltar', 'voltem', 'consulta', 'seguimento', 'controlo', 'se ficar tonto']}}]},
+  pilar: {
+    hip: [
+      {id: 'avanzada', es: 'Enfermedad avanzada sin tratamiento curativo: necesidades de atención paliativa', en: 'Advanced disease without curative treatment: palliative care needs', pt: 'Doença avançada sem tratamento curativo: necessidades de cuidados paliativos', k: {es: ['avanzad', 'paliativ', 'incurable', 'no curativ', 'sin curacion', 'terminal', 'metastas', 'extendido'], en: ['advanced', 'palliative', 'incurable', 'not curable', 'non curative', 'terminal', 'metasta', 'spread'], pt: ['avancad', 'paliativ', 'incuravel', 'nao curativ', 'sem cura', 'terminal', 'metasta', 'espalhou']}},
+      {id: 'sintomas', es: 'Síntomas que controlar (dolor, cansancio, falta de apetito, insomnio)', en: 'Symptoms to control (pain, tiredness, poor appetite, insomnia)', pt: 'Sintomas a controlar (dor, cansaço, falta de apetite, insónia)', k: {es: ['dolor', 'cansancio', 'astenia', 'apetito', 'anorexia', 'insomnio', 'sintomas'], en: ['pain', 'tired', 'fatigue', 'appetite', 'anorexia', 'insomnia', 'symptoms'], pt: ['dor ', 'dores', 'cansaco', 'astenia', 'apetite', 'anorexia', 'insonia', 'sintomas']}},
+      {id: 'familia', es: 'Necesidades de la familia (cuidador frágil, comunicación con los hijos)', en: 'Family needs (frail carer, communication with the children)', pt: 'Necessidades da família (cuidador frágil, comunicação com os filhos)', k: {es: ['marido', 'familia', 'hijo', 'hija', 'cuidador', 'andres'], en: ['husband', 'family', 'son', 'daughter', 'carer', 'andres'], pt: ['marido', 'familia', 'filho', 'filha', 'cuidador', 'andres']}}],
+    plan: [
+      {id: 'informar', es: 'Explorar qué sabe y quiere saber, informar poco a poco y comprobar lo entendido', en: 'Explore what she knows and wants to know, inform gradually and check understanding', pt: 'Explorar o que sabe e quer saber, informar aos poucos e confirmar o que entendeu', k: {es: ['que sabe', 'que le han dicho', 'que quiere saber', 'que le gustaria saber', 'ha entendido', 'comprobar', 'poco a poco', 'la verdad'], en: ['what do you know', 'what have you been told', 'what would you like to know', 'how much would you like', 'understood', 'check', 'step by step', 'the truth'], pt: ['o que sabe', 'o que lhe disseram', 'o que quer saber', 'o que gostaria de saber', 'percebeu', 'confirmar', 'aos poucos', 'a verdade']}},
+      {id: 'dolor', es: 'Plan para controlar el dolor y los demás síntomas', en: 'Plan to control pain and other symptoms', pt: 'Plano para controlar a dor e os outros sintomas', k: {es: ['dolor', 'analges', 'calmante', 'opioide', 'morfina', 'sintomas'], en: ['pain', 'analges', 'painkiller', 'opioid', 'morphine', 'symptoms'], pt: ['dor ', 'dores', 'analges', 'opioide', 'morfina', 'sintomas']}},
+      {id: 'domicilio', es: 'Cuidados en el domicilio con el programa de atención paliativa', en: 'Care at home with the palliative care programme', pt: 'Cuidados no domicílio com o programa de cuidados paliativos', k: {es: ['domicilio', 'en casa', 'en su casa', 'paliativ', 'palet', 'enfermera', 'visita'], en: ['at home', 'home visit', 'palliative', 'district nurse', 'nurse', 'visit'], pt: ['domicilio', 'em casa', 'paliativ', 'enfermeir', 'visita']}},
+      {id: 'disponibilidad', es: 'Disponibilidad y seguimiento cercano', en: 'Availability and close follow-up', pt: 'Disponibilidade e seguimento próximo', k: {es: ['llamar', 'llameme', 'telefono', 'disponible', 'aqui estoy', 'cita', 'volver', 'seguimiento', 'la semana que viene'], en: ['call me', 'ring', 'phone', 'available', "i'll be here", 'appointment', 'come back', 'follow up', 'next week'], pt: ['telefonar', 'ligar', 'telefone', 'disponivel', 'aqui estou', 'consulta', 'voltar', 'seguimento', 'para a semana']}}]}
+};
+
+/* ── segunda visita («Mi cupo»): la evolución depende, de forma determinista, de lo que se hizo en la primera.
+   claves = temas de la entrevista que había que explorar; plan = elementos del plan (en el cierre o dichos al paciente). Basta con UNO de plan. ── */
+const VISITA2 = {
+  carmen: {claves: ['medicacion', 'preocupaciones', 'expectativas'], plan: ['simplificar', 'confirmar'],
+    bien: {entrada: {es: 'Carmen vuelve a las cuatro semanas con las tomas de tensión de casa.', en: 'Carmen returns four weeks later with her home blood pressure readings.', pt: 'Carmen volta quatro semanas depois com as medições de tensão de casa.'},
+      r: {es: {motivo: 'Le traigo las tomas de casa, como quedamos. Desde que lo tomo todo por la mañana no se me olvida ninguna.', cronologia: 'Llevo así casi un mes, desde la última vez que vine.', sintomas: 'Bien. Los dolores de cabeza de la tarde casi ni los noto.', medicacion: 'Ahora todo junto por la mañana, con el café. Lo de los tobillos no ha vuelto.', preocupaciones: 'Más tranquila. Lo de mi madre ya no me quita el sueño como antes.', expectativas: 'Saber si así está bien o hay que tocar algo.', plan: 'Perfecto, seguimos así entonces.'},
+        en: {motivo: "I've brought my home readings, as we agreed. Since I take everything in the morning I don't miss any.", cronologia: "It's been like that for nearly a month, since I was last here.", sintomas: 'Fine. I hardly notice the afternoon headaches.', medicacion: 'Now all together in the morning, with my coffee. The ankle thing has not come back.', preocupaciones: "Calmer. My mother's story doesn't keep me awake like before.", expectativas: 'To know whether this is all right or something needs changing.', plan: "Perfect, we'll carry on like this then."},
+        pt: {motivo: 'Trago-lhe as medições de casa, como combinámos. Desde que tomo tudo de manhã não me esqueço de nenhum.', cronologia: 'Estou assim há quase um mês, desde a última vez que vim.', sintomas: 'Bem. As dores de cabeça da tarde quase nem as noto.', medicacion: 'Agora tudo junto de manhã, com o café. Isso dos tornozelos não voltou.', preocupaciones: 'Mais tranquila. O caso da minha mãe já não me tira o sono como antes.', expectativas: 'Saber se assim está bem ou se é preciso mudar alguma coisa.', plan: 'Perfeito, então continuamos assim.'}},
+      docente: {es: ['Abordar la adherencia y lo que preocupaba a Carmen permitió un plan que ella puede cumplir.', 'Ahora toca valorar las tomas domiciliarias antes de decidir si hace falta intensificar el tratamiento.'], en: ['Addressing adherence and what worried Carmen allowed a plan she can follow.', 'Now assess the home readings before deciding whether treatment needs intensifying.'], pt: ['Abordar a adesão e o que preocupava a Carmen permitiu um plano que ela consegue cumprir.', 'Agora é altura de avaliar as medições domiciliárias antes de decidir se é preciso intensificar o tratamento.']}},
+    mal: {entrada: {es: 'Carmen vuelve a las cuatro semanas, inquieta: en la farmacia le siguen dando la tensión alta.', en: 'Carmen returns four weeks later, uneasy: the pharmacy keeps telling her that her blood pressure is high.', pt: 'Carmen volta quatro semanas depois, inquieta: na farmácia continuam a dizer-lhe que tem a tensão alta.'},
+      r: {es: {motivo: 'Vengo porque me la siguen dando alta. Hago lo que puedo, pero no sé…', cronologia: 'Igual que hace un mes; no ha cambiado nada.', sintomas: 'Los dolores de cabeza de la tarde siguen igual.', medicacion: 'La de la noche se me sigue pasando muchas veces, como antes. Y la de los tobillos no la he vuelto a tomar.', preocupaciones: 'Ahora sí estoy asustada. Cada vez que me duele la cabeza pienso en mi madre.', expectativas: 'Que me diga qué hago mal, porque yo ya no sé.', plan: 'Bueno… si usted lo dice. Pero ayúdeme a acordarme.'},
+        en: {motivo: "I've come because they still say it's high. I do what I can, but I don't know…", cronologia: "Same as a month ago; nothing has changed.", sintomas: 'The afternoon headaches are just the same.', medicacion: "I still often miss the night one, like before. And I haven't taken the ankle one again.", preocupaciones: "Now I really am scared. Every time I get a headache I think of my mother.", expectativas: "For you to tell me what I'm doing wrong, because I don't know any more.", plan: 'Well… if you say so. But help me remember.'},
+        pt: {motivo: 'Venho porque continuam a dizer que está alta. Faço o que posso, mas não sei…', cronologia: 'Igual a há um mês; não mudou nada.', sintomas: 'As dores de cabeça da tarde continuam iguais.', medicacion: 'O da noite continua a passar-me muitas vezes, como antes. E o dos tornozelos não voltei a tomar.', preocupaciones: 'Agora estou mesmo assustada. Sempre que me dói a cabeça penso na minha mãe.', expectativas: 'Que me diga o que estou a fazer mal, porque eu já não sei.', plan: 'Bem… se o diz. Mas ajude-me a lembrar-me.'}},
+      docente: {es: ['Sin explorar la adherencia ni lo que Carmen esperaba, el problema real (olvidos y un fármaco abandonado) sigue igual y el miedo ha crecido.', 'Riesgo de inercia clínica o de añadir fármacos sin resolver la causa: primero, adherencia y acuerdo.'], en: ['Without exploring adherence or what Carmen expected, the real problem (missed doses and a drug she stopped) is unchanged and her fear has grown.', 'Risk of clinical inertia, or of adding drugs without addressing the cause: adherence and agreement first.'], pt: ['Sem explorar a adesão nem o que a Carmen esperava, o problema real (esquecimentos e um fármaco abandonado) continua igual e o medo aumentou.', 'Risco de inércia clínica ou de juntar fármacos sem resolver a causa: primeiro, adesão e acordo.']}}},
+  antonio: {claves: ['expectativas', 'sintomas'], plan: ['sintomatico', 'seguridad'],
+    bien: {entrada: {es: 'Antonio vuelve a las tres semanas por otra cosa: quiere hablar del tabaco.', en: 'Antonio returns three weeks later about something else: he wants to talk about smoking.', pt: 'António volta três semanas depois por outra coisa: quer falar do tabaco.'},
+      r: {es: {motivo: 'Lo del catarro se me pasó en una semana, sin antibiótico, como me dijo. Y le he dado vueltas a lo del tabaco.', cronologia: 'El catarro se me quitó a los siete u ocho días. Lo del tabaco lo llevo pensando desde que vine.', sintomas: 'Ya no tengo tos. Bueno, la de fumador por las mañanas.', habitos: 'Sigo con el paquete diario, pero quiero intentarlo. En el camión es donde más fumo.', preocupaciones: 'Lo de mi compañero. Y que mis hijos me ven fumar.', expectativas: 'Que me diga cómo lo dejo sin dejar de trabajar.', plan: 'Vale. Si me ayuda, pongo fecha.'},
+        en: {motivo: "The cold cleared up in a week, without an antibiotic, as you said. And I've been thinking about the smoking.", cronologia: "The cold went after seven or eight days. I've been thinking about smoking since I came.", sintomas: "No more cough. Well, the smoker's cough in the mornings.", habitos: "Still a pack a day, but I want to try. The lorry is where I smoke most.", preocupaciones: "My workmate. And that my kids see me smoking.", expectativas: "For you to tell me how to quit while I keep working.", plan: "OK. If you help me, I'll set a date."},
+        pt: {motivo: 'A constipação passou numa semana, sem antibiótico, como me disse. E tenho andado a pensar no tabaco.', cronologia: 'A constipação passou ao fim de sete ou oito dias. Isso do tabaco ando a pensar desde que cá vim.', sintomas: 'Já não tenho tosse. Bem, a de fumador de manhã.', habitos: 'Continuo com o maço por dia, mas quero tentar. É no camião que fumo mais.', preocupaciones: 'O caso do meu colega. E que os meus filhos me veem fumar.', expectativas: 'Que me diga como deixo sem deixar de trabalhar.', plan: 'Está bem. Se me ajudar, marco uma data.'}},
+      docente: {es: ['Negociar la expectativa de antibiótico y dejar una red de seguridad evitó el antibiótico y mantuvo la confianza.', 'La confianza abre la puerta a la intervención sobre el tabaco: es el momento de ofrecer ayuda para dejarlo.'], en: ['Negotiating the antibiotic expectation and safety-netting avoided an antibiotic and kept his trust.', 'Trust opens the door to a smoking intervention: now is the moment to offer help to quit.'], pt: ['Negociar a expectativa de antibiótico e deixar uma rede de segurança evitou o antibiótico e manteve a confiança.', 'A confiança abre a porta à intervenção sobre o tabaco: é o momento de oferecer ajuda para deixar de fumar.']}},
+    mal: {entrada: {es: 'Antonio vuelve a los cuatro días, molesto: fue a urgencias y le dieron un antibiótico.', en: 'Antonio returns four days later, annoyed: he went to A&E and was given an antibiotic.', pt: 'António volta quatro dias depois, aborrecido: foi às urgências e deram-lhe um antibiótico.'},
+      r: {es: {motivo: 'Me fui de aquí sin saber qué hacer. Fui a urgencias y allí me dieron el antibiótico. Vengo por el papel del trabajo, que no he podido ir.', cronologia: 'Fui a urgencias al día siguiente de venir aquí.', sintomas: 'La tos sigue, igual que antes. El antibiótico me ha soltado el vientre.', medicacion: 'El antibiótico de urgencias, el jarabe y paracetamol.', preocupaciones: 'Que esto no se me quite y perder más días de trabajo.', expectativas: 'El papel de la baja y que me diga por qué no se me quita.', plan: 'Bueno… a ver si esta vez sirve.'},
+        en: {motivo: "I left here not knowing what to do. I went to A&E and they gave me the antibiotic. I've come for the work form, because I couldn't go in.", cronologia: 'I went to A&E the day after I came here.', sintomas: 'The cough is still there, same as before. The antibiotic has given me diarrhoea.', medicacion: 'The antibiotic from A&E, the syrup and paracetamol.', preocupaciones: "That this won't go away and I'll lose more days of work.", expectativas: "The sick note, and for you to tell me why it won't clear up.", plan: "Well… let's see if it works this time."},
+        pt: {motivo: 'Saí daqui sem saber o que fazer. Fui às urgências e lá deram-me o antibiótico. Venho pelo papel do trabalho, que não pude ir.', cronologia: 'Fui às urgências no dia a seguir a vir cá.', sintomas: 'A tosse continua, igual. O antibiótico soltou-me a barriga.', medicacion: 'O antibiótico das urgências, o xarope e paracetamol.', preocupaciones: 'Que isto não passe e perder mais dias de trabalho.', expectativas: 'O papel da baixa e que me diga porque é que isto não passa.', plan: 'Bem… a ver se desta vez serve.'}},
+      docente: {es: ['Sin explorar sus expectativas (antibiótico y no perder trabajo) ni dar una red de seguridad, buscó el antibiótico en otro sitio: más efectos adversos y la misma evolución natural.', 'Ahora hay que reparar la relación, explicar la evolución esperada y abordar la incapacidad temporal.'], en: ['Without exploring his expectations (antibiotic, not losing work) or safety-netting, he sought an antibiotic elsewhere: more side effects and the same natural course.', 'Now the relationship needs repairing, the expected course explaining and sick leave addressing.'], pt: ['Sem explorar as expectativas (antibiótico e não perder trabalho) nem deixar uma rede de segurança, procurou o antibiótico noutro lado: mais efeitos adversos e a mesma evolução natural.', 'Agora é preciso reparar a relação, explicar a evolução esperada e abordar a baixa.']}}},
+  rosa: {claves: ['familia', 'preocupaciones', 'expectativas'], plan: ['recursos', 'familia', 'valorarmadre'],
+    bien: {entrada: {es: 'Rosa vuelve a las cinco semanas. Su madre ya va tres mañanas a un centro de día.', en: 'Rosa returns five weeks later. Her mother now goes to a day centre three mornings a week.', pt: 'Rosa volta cinco semanas depois. A mãe já vai a um centro de dia três manhãs por semana.'},
+      r: {es: {motivo: 'Vengo a contarle cómo va. Mi madre va al centro de día tres mañanas y mi hermano viene un fin de semana de cada dos.', cronologia: 'Desde hace tres semanas, más o menos, desde que vino la trabajadora social.', sintomas: 'Duermo mejor; no del tirón, pero mejor. El dolor de cabeza ya es de vez en cuando.', medicacion: 'Las pastillas de mi madre ya no las toco. La enfermera vino a casa y le revisó las suyas.', preocupaciones: 'Sigo preocupada por ella, pero ya no estoy sola con todo.', expectativas: 'Que me diga si voy bien. Y seguir con el grupo de cuidadoras que me dijo la enfermera.', plan: 'Sí, me parece bien seguir así.'},
+        en: {motivo: "I've come to tell you how it's going. My mother goes to the day centre three mornings a week and my brother comes every other weekend.", cronologia: 'For about three weeks, since the social worker came.', sintomas: "I sleep better; not right through, but better. The headache is only now and then.", medicacion: "I don't touch my mother's tablets any more. The nurse came to the house and reviewed hers.", preocupaciones: "I still worry about her, but I'm not alone with everything any more.", expectativas: "For you to tell me if I'm doing all right. And to keep going to the carers' group the nurse told me about.", plan: 'Yes, carrying on like this sounds good.'},
+        pt: {motivo: 'Venho contar-lhe como está a correr. A minha mãe vai ao centro de dia três manhãs e o meu irmão vem um fim de semana sim, outro não.', cronologia: 'Há umas três semanas, desde que veio a assistente social.', sintomas: 'Durmo melhor; não de seguida, mas melhor. A dor de cabeça já é de vez em quando.', medicacion: 'Os comprimidos da minha mãe já não lhes toco. A enfermeira foi a casa e reviu os dela.', preocupaciones: 'Continuo preocupada com ela, mas já não estou sozinha com tudo.', expectativas: 'Que me diga se estou a ir bem. E continuar com o grupo de cuidadoras de que a enfermeira me falou.', plan: 'Sim, parece-me bem continuar assim.'}},
+      docente: {es: ['El enfoque familiar (recursos, reparto de cuidados, valorar a la madre) mejoró a la vez a la cuidadora y a la persona cuidada.', 'El seguimiento de la cuidadora continúa: el riesgo de agotamiento no desaparece.'], en: ['The family-oriented approach (resources, sharing care, assessing the mother) improved both the carer and the person cared for.', 'Follow-up of the carer continues: the risk of exhaustion does not go away.'], pt: ['A abordagem familiar (recursos, partilha dos cuidados, avaliar a mãe) melhorou ao mesmo tempo a cuidadora e a pessoa cuidada.', 'O seguimento da cuidadora continua: o risco de esgotamento não desaparece.']}},
+    mal: {entrada: {es: 'Rosa vuelve a las cinco semanas: su madre se cayó otra vez la semana pasada.', en: 'Rosa returns five weeks later: her mother fell again last week.', pt: 'Rosa volta cinco semanas depois: a mãe voltou a cair na semana passada.'},
+      r: {es: {motivo: 'El jueves mi madre se volvió a caer, de noche. Yo me había tomado media pastilla de las suyas para poder dormir y no la oí. No se rompió nada, pero…', cronologia: 'Fue el jueves pasado. Y yo cada día estoy peor.', sintomas: 'Lloro por cualquier cosa y no doy más. El dolor de cabeza no se me quita.', medicacion: 'Algunas noches sigo cogiendo media pastilla de las de mi madre. Ya lo sé, no debería.', preocupaciones: 'Que esto no se acabe nunca. Y la culpa por lo de la caída.', expectativas: 'Ayuda. De verdad, la que sea.', plan: 'Sí… lo que usted diga.'},
+        en: {motivo: "On Thursday my mother fell again, at night. I'd taken half of one of her tablets so I could sleep, and I didn't hear her. She didn't break anything, but…", cronologia: "It was last Thursday. And I'm worse every day.", sintomas: "I cry at anything and I can't go on. The headache won't go away.", medicacion: "Some nights I still take half of one of my mother's tablets. I know, I shouldn't.", preocupaciones: 'That this will never end. And the guilt about the fall.', expectativas: 'Help. Really, any help.', plan: 'Yes… whatever you say.'},
+        pt: {motivo: 'Na quinta-feira a minha mãe voltou a cair, de noite. Eu tinha tomado meio comprimido dos dela para conseguir dormir e não a ouvi. Não partiu nada, mas…', cronologia: 'Foi na quinta-feira passada. E eu estou cada dia pior.', sintomas: 'Choro por tudo e já não aguento. A dor de cabeça não passa.', medicacion: 'Algumas noites continuo a tirar meio comprimido dos da minha mãe. Eu sei, não devia.', preocupaciones: 'Que isto nunca acabe. E a culpa pela queda.', expectativas: 'Ajuda. A sério, qualquer uma.', plan: 'Sim… o que o senhor doutor disser.'}},
+      docente: {es: ['Sin explorar el contexto familiar ni activar recursos, el agotamiento ha empeorado y ha tenido consecuencias para las dos: otra caída de la madre.', 'Ahora hay que actuar con prioridad: recursos sociosanitarios, valorar a la madre y vigilar el estado de ánimo de Rosa.'], en: ['Without exploring the family context or activating resources, the exhaustion has worsened and had consequences for both: another fall for the mother.', 'Now act as a priority: health and social resources, assess the mother and watch Rosa’s mood.'], pt: ['Sem explorar o contexto familiar nem ativar recursos, o esgotamento agravou-se e teve consequências para as duas: outra queda da mãe.', 'Agora é preciso agir com prioridade: recursos sociais e de saúde, avaliar a mãe e vigiar o estado de ânimo da Rosa.']}}},
+  lucia: {claves: ['ideas', 'preocupaciones', 'expectativas'], plan: ['cesacion'],
+    bien: {entrada: {es: 'Lucía vuelve a las seis semanas: dejó de fumar hace doce días.', en: 'Lucía returns six weeks later: she stopped smoking twelve days ago.', pt: 'Lúcia volta seis semanas depois: deixou de fumar há doze dias.'},
+      r: {es: {motivo: 'Vengo a contarle que lo he dejado. Doce días ya, ¡quién me lo iba a decir!', cronologia: 'Puse la fecha el día del cumpleaños de mi niña, hace doce días.', sintomas: 'Toso un poco más por las mañanas, pero subo las escaleras mejor. Y duermo regular.', habitos: 'Nada de tabaco. Algún chicle de nicotina cuando me agobio. Y empecé el gimnasio, dos días a la semana.', preocupaciones: 'Recaer en una cena o con el café de la oficina. Y lo del peso.', expectativas: 'Que me ayude a no volver. Y lo de la píldora, que me dijo que había que cambiarla.', plan: 'Sí, vamos a por ello.'},
+        en: {motivo: "I've come to tell you I've quit. Twelve days now, who'd have thought!", cronologia: "I set the date for my daughter's birthday, twelve days ago.", sintomas: 'I cough a bit more in the mornings, but I manage the stairs better. And I sleep so-so.', habitos: "No cigarettes at all. The odd nicotine gum when I feel stressed. And I've started the gym, two days a week.", preocupaciones: 'Relapsing at a dinner or with the office coffee. And the weight.', expectativas: "For you to help me not go back. And the pill thing, you said it needed changing.", plan: "Yes, let's go for it."},
+        pt: {motivo: 'Venho contar-lhe que deixei. Já são doze dias, quem diria!', cronologia: 'Marquei a data no dia de anos da minha filha, há doze dias.', sintomas: 'Tusso um pouco mais de manhã, mas subo melhor as escadas. E durmo assim-assim.', habitos: 'Nada de tabaco. Uma pastilha de nicotina quando me sinto aflita. E comecei o ginásio, dois dias por semana.', preocupaciones: 'Recair num jantar ou com o café do escritório. E o peso.', expectativas: 'Que me ajude a não voltar. E a questão da pílula, que me disse que era preciso mudar.', plan: 'Sim, vamos a isso.'}},
+      docente: {es: ['Explorar la ambivalencia y ofrecer ayuda concreta convirtió una demanda burocrática en un abandono del tabaco.', 'Ahora: prevención de recaídas, peso y revisar el método anticonceptivo.'], en: ['Exploring ambivalence and offering concrete help turned a paperwork request into quitting smoking.', 'Now: relapse prevention, weight, and reviewing the contraceptive method.'], pt: ['Explorar a ambivalência e oferecer ajuda concreta transformou um pedido burocrático no abandono do tabaco.', 'Agora: prevenção de recaídas, peso e rever o método contracetivo.']}},
+    mal: {entrada: {es: 'Lucía vuelve a las seis semanas con tos y mocos: sigue fumando igual.', en: 'Lucía returns six weeks later with a cough and runny nose: she is still smoking as much.', pt: 'Lúcia volta seis semanas depois com tosse e expetoração: continua a fumar o mesmo.'},
+      r: {es: {motivo: 'Vengo porque llevo una semana con tos y flemas. Y sí, sigo fumando; lo del gimnasio lo dejé.', cronologia: 'La tos, una semana. El gimnasio lo dejé a las dos semanas, me ahogaba.', sintomas: 'Tos con flemas, sobre todo por la mañana, y me ahogo más que antes subiendo.', habitos: 'Fumo igual, unos quince. Con el estrés, algún día más.', preocupaciones: 'Me da vergüenza venir otra vez con lo mismo. Mi niña ya ni me dice nada.', expectativas: 'Algo para la tos. Lo del tabaco… no sé si soy capaz.', plan: 'No sé… a lo mejor más adelante.'},
+        en: {motivo: "I've come because I've had a cough and phlegm for a week. And yes, I'm still smoking; I gave up the gym.", cronologia: 'The cough, a week. I gave up the gym after two weeks, I was too breathless.', sintomas: "A cough with phlegm, mostly in the morning, and I'm more breathless than before on the stairs.", habitos: 'Smoking the same, about fifteen. With the stress, some days more.', preocupaciones: "I'm embarrassed to come back with the same thing. My daughter doesn't even say anything any more.", expectativas: "Something for the cough. The smoking… I don't know if I can.", plan: "I don't know… maybe later."},
+        pt: {motivo: 'Venho porque estou há uma semana com tosse e expetoração. E sim, continuo a fumar; o ginásio deixei.', cronologia: 'A tosse, uma semana. Deixei o ginásio ao fim de duas semanas, ficava sem ar.', sintomas: 'Tosse com expetoração, sobretudo de manhã, e fico mais sem ar do que antes a subir.', habitos: 'Fumo o mesmo, uns quinze. Com o stress, alguns dias mais.', preocupaciones: 'Tenho vergonha de voltar com o mesmo. A minha filha já nem me diz nada.', expectativas: 'Alguma coisa para a tosse. O tabaco… não sei se sou capaz.', plan: 'Não sei… se calhar mais tarde.'}},
+      docente: {es: ['Sin explorar sus motivos (su hija, su padre) ni ofrecer ayuda concreta, la oportunidad se perdió y la autoeficacia ha bajado.', 'Sigue pendiente valorar la disnea y el anticonceptivo; el tabaco se aborda sin culpabilizar, reforzando lo que sí logró (tres meses sin fumar).'], en: ['Without exploring her reasons (her daughter, her father) or offering concrete help, the opportunity was lost and her self-efficacy has dropped.', 'The breathlessness and the contraceptive are still pending; smoking is addressed without blame, reinforcing what she did achieve (three months smoke-free).'], pt: ['Sem explorar os motivos (a filha, o pai) nem oferecer ajuda concreta, a oportunidade perdeu-se e a autoeficácia diminuiu.', 'Continua pendente avaliar a dispneia e o contracetivo; o tabaco aborda-se sem culpabilizar, reforçando o que conseguiu (três meses sem fumar).']}}}
+};
+
+/* ── lógica pura del cierre, la segunda visita y las competencias ── */
+const _hay = (texto, ks) => { const h = _pad(texto); return ks.some(k => h.includes(' ' + norm(k) + (k.endsWith(' ') ? ' ' : ''))); };
+/* juicio y plan: hipótesis solo en el juicio; el plan cuenta si aparece en el plan escrito O en lo que se dijo al paciente */
+function evaluaCierre(casoId, juicio, plan, dichoAlPaciente, lang) {
+  const c = CIERRE[casoId]; if (!c) return null;
+  const k = el => el.k[lang] || el.k.es;
+  return {hip: c.hip.map(el => ({id: el.id, ok: _hay(juicio, k(el))})), plan: c.plan.map(el => ({id: el.id, ok: _hay(plan + ' \n ' + dichoAlPaciente, k(el))}))};
+}
+/* ¿qué pasó entre la visita 1 y la 2? reg = registro de la visita 1 en S.consultas */
+function evolucion(casoId, reg) {
+  const v = VISITA2[casoId]; if (!v || !reg) return null;
+  const faltanTemas = v.claves.filter(id => !(reg.cubiertos || []).includes(id));
+  const planOk = v.plan.some(id => (reg.plan || []).includes(id));
+  return {tipo: !faltanTemas.length && planOk ? 'bien' : 'mal', faltanTemas, planOk};
+}
+/* el paciente tal como se presenta en esta visita (la visita 2 sobrescribe parte del guion) */
+function vistaCaso(casoId, visita = 1, tipo = 'bien') {
+  const c = CASO(casoId); if (visita !== 2 || !VISITA2[casoId]) return c;
+  const o = VISITA2[casoId][tipo], r = {};
+  for (const lg of Object.keys(c.r)) r[lg] = {...c.r[lg], ...(o.r[lg] || {})};
+  return {...c, entrada: o.entrada, r, docente: o.docente, visita: 2, evol: tipo};
+}
+/* competencias de la entrevista (lista de verificación tipo ECOE, calculada por el código; NO es una nota) */
+const COMPETENCIAS = [
+  {id: 'recibimiento', es: 'Recibimiento', en: 'Opening', pt: 'Acolhimento', temas: ['saludo'], min: 1},
+  {id: 'biomedica', es: 'Exploración del problema', en: 'Exploring the problem', pt: 'Exploração do problema', temas: ['motivo', 'cronologia', 'sintomas', 'antecedentes', 'medicacion'], min: 4},
+  {id: 'perspectiva', es: 'Perspectiva del paciente (ideas, preocupaciones, expectativas)', en: "Patient's perspective (ideas, concerns, expectations)", pt: 'Perspetiva do doente (ideias, preocupações, expectativas)', temas: ['ideas', 'preocupaciones', 'expectativas'], min: 3},
+  {id: 'contexto', es: 'Contexto biopsicosocial', en: 'Biopsychosocial context', pt: 'Contexto biopsicossocial', temas: ['familia', 'habitos'], min: 2},
+  {id: 'estilo', es: 'Preguntas abiertas (al menos un tercio)', en: 'Open questions (at least a third)', pt: 'Perguntas abertas (pelo menos um terço)'},
+  {id: 'cierreEnt', es: 'Cierre de la entrevista (resumen, plan, seguimiento)', en: 'Closing the interview (summary, plan, follow-up)', pt: 'Fecho da entrevista (resumo, plano, seguimento)', temas: ['resumen', 'plan', 'seguimiento'], min: 3},
+  {id: 'juicio', es: 'Juicio clínico', en: 'Clinical judgement', pt: 'Juízo clínico'},
+  {id: 'planClin', es: 'Plan clínico', en: 'Clinical plan', pt: 'Plano clínico'},
+  {id: 'tiempo', es: 'Gestión del tiempo', en: 'Time management', pt: 'Gestão do tempo'}
+];
+/* estado de cada competencia: 'si' · 'parcial' · 'no' · null (no aplica) */
+function competencias(an, cierre, cons) {
+  const out = {};
+  for (const cp of COMPETENCIAS) {
+    let est = null, det = '';
+    if (cp.temas) { const n = cp.temas.filter(id => an.cubiertos.includes(id)).length; est = n >= cp.min ? 'si' : n ? 'parcial' : 'no'; det = n + '/' + cp.temas.length; }
+    else if (cp.id === 'estilo') { const f = an.preguntas ? an.abiertas / an.preguntas : 0; est = f >= 1 / 3 ? 'si' : an.abiertas ? 'parcial' : 'no'; det = an.abiertas + '/' + an.preguntas; }
+    else if ((cp.id === 'juicio' || cp.id === 'planClin') && cierre) { const arr = cp.id === 'juicio' ? cierre.hip : cierre.plan, n = arr.filter(x => x.ok).length; est = n * 2 >= arr.length ? 'si' : n ? 'parcial' : 'no'; det = n + '/' + arr.length; }
+    else if (cp.id === 'tiempo' && cons && cons.limite) { est = cons.agotado ? 'no' : 'si'; det = Math.round((cons.dur || 0) / 60) + '/' + Math.round(cons.limite / 60) + ' min'; }
+    out[cp.id] = {est, det};
+  }
+  return out;
+}
+/* tutor oral: preguntas del banco aptas para explicarse en voz alta (comprender, aplicar, analizar), en orden estable */
+function itemsOrales(ra) { return BANCO.filter(q => q.ra === ra && q.b >= 2).map(q => q.id); }
+function siguienteOral(ra, hechos) { const its = itemsOrales(ra); const pend = its.filter(id => !hechos.includes(id)); return (pend.length ? pend : its)[0] || null; }
+
 /* ══ Lógica pura de FamilIA (sin DOM): se prueba en Node con vm. Mismos eventos y misma hora → misma ruta.
    La IA no interviene en nada de este fichero. ══ */
 const ITEM = Object.fromEntries(BANCO.map(q => [q.id, q]));
@@ -2503,11 +2922,11 @@ function bancoGIFT(lang) {
 
 /* ══ FamilIA · interfaz. La lógica pura (modelo, ruta, cálculos, cobertura) está en nucleo.js; aquí solo se pinta y se llama a la IA.
    Idiomas: frases en español con t(); los diccionarios en i18n.js. El estado guarda DATOS, no frases. ══ */
-const STEPS = ['Inicio', 'Ruta', 'Consulta', 'Decisiones', 'Simulacro', 'Progreso'];
+const STEPS = ['Inicio', 'Ruta', 'Consulta', 'Tutor oral', 'Decisiones', 'Simulacro', 'Progreso'];
 const HUBS = ['Guía docente'];
-const NAV = [['Empezar', 'Prueba el ejemplo: no necesita clave.'], ['Siguiente: consulta', 'Responde y pulsa «Siguiente pregunta».'], ['Siguiente: decisiones', 'Habla o escribe; termina la consulta para ver el análisis.'],
+const NAV = [['Empezar', 'Prueba el ejemplo: no necesita clave.'], ['Siguiente: consulta', 'Responde y pulsa «Siguiente pregunta».'], ['Siguiente: tutor oral', 'Habla o escribe; termina la consulta para ver el análisis.'], ['Siguiente: decisiones', 'Explica en voz alta antes de ver la respuesta.'],
   ['Siguiente: simulacro', 'Mueve los valores o resuelve un reto.'], ['Siguiente: progreso', 'Contesta, deja en blanco lo que no sepas y corrige.'], ['Volver al inicio', 'Descarga tu progreso o calcula tu nota.']];
-const RENDER = {0: pintaInicio, 1: pintaRuta, 2: pintaConsulta, 3: pintaLab, 4: pintaSim, 5: pintaProgreso, 6: pintaGuia};
+const RENDER = {0: pintaInicio, 1: pintaRuta, 2: pintaConsulta, 3: pintaTutor, 4: pintaLab, 5: pintaSim, 6: pintaProgreso, 7: pintaGuia};
 const GLOS = [
   ['¿Qué es FamilIA?', 'Un sistema de práctica para Medicina Familiar y Comunitaria (asignatura 1960, Grado en Medicina, UMH) construido a partir de su guía docente. Su contenido está pendiente de revisión por el profesorado.'],
   ['Ruta adaptativa', 'Primero, una pregunta de cada resultado de aprendizaje (diagnóstico). Después el código elige: repasos que te tocan (primero lo fallado) y, si no hay, el resultado de aprendizaje con menos dominio, intercalando temas. Siempre ves el porqué.'],
@@ -2516,9 +2935,13 @@ const GLOS = [
   ['Análisis de la entrevista', 'El código detecta por palabras clave qué temas has explorado (saludo, pregunta abierta, ideas, preocupaciones, expectativas, resumen, plan…). Es orientativo: una pregunta formulada de forma poco habitual puede no reconocerse.'],
   ['Qué hace la IA', 'Con tu clave, la IA interpreta al paciente y, si lo pides, comenta tu entrevista. El código descarta las respuestas del paciente que usen términos de diagnóstico o cifras que no están en el guion, y comprueba que las citas del comentario aparecen en lo que dijiste. La IA nunca pone notas.'],
   ['Privacidad', 'Todo se guarda solo en este navegador. Los pacientes son ficticios: no escribas datos de pacientes reales. Antes del primer envío a tu proveedor de IA ves lo que sale.'],
+  ['Mi cupo y segunda visita', 'Tras la visita 1, el paciente vuelve semanas después. Cómo vuelve lo decide el código, no la IA: depende de si exploraste los temas clave del caso y acordaste algún elemento esencial del plan (escrito en el cierre o dicho al paciente). El análisis te explica por qué ha evolucionado así.'],
+  ['Modo ECOE y consulta telefónica', 'Con cronómetro, la consulta termina sola al acabarse el tiempo (7 minutos, como una estación de ECOE, o 10, como una consulta real). En la consulta telefónica el paciente no te ve ni puedes explorarle: todo depende de las preguntas.'],
+  ['Juicio clínico y plan', 'Al terminar, escribes o dictas tu juicio clínico y tu plan. El código busca los elementos clave del caso por palabras clave: es orientativo y no es una nota. Junto con la entrevista, da la lista de competencias tipo ECOE.'],
+  ['Tutor oral', 'Explicas en voz alta cómo resolverías una pregunta del banco antes de ver las opciones. Sin clave, comparas con la respuesta de referencia; con clave, la IA te dice qué está bien y qué falta, citando tus palabras (el código comprueba cada cita), y te hace una pregunta de seguimiento. No pone notas.'],
   ['Límites', 'Las preguntas y los casos no los ha revisado aún el profesorado. En las preguntas, la opción correcta tiende a ser la más completa: no te fíes de esa pista. La app no demuestra por sí sola que mejore el rendimiento.']
 ];
-let S = {eventos: [], actual: null, cons: null, consultas: [], sim: null, retoSem: '', retoVer: false, notas: {}, seud: '', esEjemplo: false};
+let S = {eventos: [], actual: null, cons: null, consultas: [], sim: null, retoSem: '', retoVer: false, notas: {}, seud: '', esEjemplo: false, orales: {}, oral: null};
 let ENVIO_OK = false;
 const L = o => (o && (o[LANG] || o.es)) || '';
 const raTxt = r => LANG === 'es' ? r.lit : r[LANG];
@@ -2534,14 +2957,17 @@ const registra = e => { S.eventos.push({...e, ts: e.ts || Date.now()}); S.esEjem
 function consultaDemo(lang) {
   const c = CASO(DEMO.caso), turnos = [];
   DEMO.q[lang].forEach(q => { turnos.push({de: 'est', txt: q}); turnos.push({de: 'pac', txt: respuestaLocal(c, q, lang)}); });
-  return {caso: c.id, lang, turnos, fin: true, fb: null};
+  const plan = {es: 'Confirmar con tomas de tensión en casa (AMPA) y revisión en dos semanas.', en: 'Confirm with home blood pressure readings and review in two weeks.', pt: 'Confirmar com medições de tensão em casa (AMPA) e revisão daqui a duas semanas.'}[lang];
+  const juicio = {es: 'Hipertensión mal controlada, probablemente por olvidos de la dosis de la noche.', en: 'Poorly controlled hypertension, probably due to missed night doses.', pt: 'Hipertensão mal controlada, provavelmente por esquecimentos da dose da noite.'}[lang];
+  const dicho = turnos.filter(x => x.de === 'est').map(x => x.txt).join(' \n ');
+  return {caso: c.id, visita: 1, modo: 'presencial', limite: 0, t0: Date.UTC(2026, 9, 1), dur: 312, lang, turnos, fin: true, fb: null, cierre: {juicio, plan, res: evaluaCierre(c.id, juicio, plan, dicho, lang)}, reg: Date.UTC(2026, 9, 1)};
 }
 function aplicaEjemplo() {
   const T0 = Date.UTC(2026, 9, 1), ev = [];
   for (let k = 0; k < 24; k++) { const s = siguiente(ev, T0 + k * 36e5); const q = ITEM[s.item]; ev.push({tipo: 'resp', item: s.item, ok: (k * 7 + +q.ra) % 3 !== 0, ts: T0 + k * 36e5}); }
   S.eventos = ev; S.actual = null; S.cons = consultaDemo(LANG);
   const a = analizaConsulta(S.cons.turnos, LANG);
-  S.consultas = [{caso: S.cons.caso, ts: T0, cubiertos: a.cubiertos, preguntas: a.preguntas, abiertas: a.abiertas}];
+  S.consultas = [{caso: S.cons.caso, visita: 1, modo: 'presencial', ts: T0, cubiertos: a.cubiertos, preguntas: a.preguntas, abiertas: a.abiertas, dur: 312, limite: 0, plan: S.cons.cierre.res.plan.filter(x => x.ok).map(x => x.id), hip: S.cons.cierre.res.hip.filter(x => x.ok).map(x => x.id)}];
   S.sim = null; S.esEjemplo = true;
 }
 window.addEventListener('langchange', () => { if (S.esEjemplo) { S.cons = consultaDemo(LANG); guarda(); } });
@@ -2552,7 +2978,7 @@ function pintaInicio() {
   $('inicioProj').innerHTML = n && !S.esEjemplo ? `${esc(t('Llevas {0} respuestas guardadas en este navegador.', n))} <button class="btn btn-ghost btn-sm" id="btnCont" type="button">${esc(t('Seguir con la ruta'))}</button>` : '';
 }
 $('btnStart').onclick = () => go(1);
-$('btnGuia').onclick = () => go(6);
+$('btnGuia').onclick = () => go(7);
 $('btnEjemplo').onclick = () => {
   if (S.eventos.length && !S.esEjemplo && !confirm(t('El ejemplo sustituye tu progreso guardado en este navegador. ¿Continuar?'))) return;
   aplicaEjemplo(); guarda(); go(2); toast(t('Ejemplo de demostración, sin usar la IA'));
@@ -2598,22 +3024,51 @@ const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 let rec = null, escuchando = false, ocupado = false;
 const consLang = () => (S.cons && S.cons.lang) || LANG;
 function pintaConsulta() {
-  $('casos').innerHTML = CASOS.map(c => `<div class="fa-caso${S.cons && S.cons.caso === c.id ? ' sel' : ''}"><div><b>${esc(L(c.nombre))}, ${c.edad}</b><p>${esc(L(c.entrada))}</p><small>${c.ra.map(r => 'RA ' + r).join(' · ')}</small></div><button class="btn ${S.cons && S.cons.caso === c.id ? 'btn-ghost' : 'btn-primary'} btn-sm" type="button" data-caso="${c.id}">${esc(t('Atender'))}</button></div>`).join('');
-  $$('[data-caso]').forEach(b => b.onclick = () => abreCaso(b.dataset.caso));
-  pintaChat(); pintaFb(); updMic(); estadoCons();
+  const tipoTxt = {motivacional: t('Conversación difícil: cambiar un hábito'), acompanante: t('Conversación difícil: paciente con acompañante'), malasnoticias: t('Conversación difícil: malas noticias')};
+  $('casos').innerHTML = CASOS.map(c => {
+    const v1 = regV1(c.id), act = S.cons && S.cons.caso === c.id, v2 = VISITA2[c.id], hecho2 = S.consultas.some(x => x.caso === c.id && x.visita === 2);
+    const b1 = `<button class="btn ${act && (S.cons.visita || 1) === 1 ? 'btn-ghost' : 'btn-primary'} btn-sm" type="button" data-caso="${c.id}" data-vis="1">${esc(v1 ? t('Repetir la visita 1') : t('Atender'))}</button>`;
+    const b2 = v2 ? (v1 ? `<button class="btn ${act && S.cons.visita === 2 ? 'btn-ghost' : 'btn-primary'} btn-sm" type="button" data-caso="${c.id}" data-vis="2">${ico('calendar')} ${esc(hecho2 ? t('Repetir la visita 2') : t('Visita 2: vuelve semanas después'))}</button>`
+      : `<small class="muted">${ico('calendar')} ${esc(t('La visita 2 se desbloquea al terminar la visita 1.'))}</small>`) : '';
+    return `<div class="fa-caso${act ? ' sel' : ''}"><div><b>${esc(L(c.nombre))}, ${c.edad}</b><p>${esc(L(c.entrada))}</p><small>${c.ra.map(r => 'RA ' + r).join(' · ')}</small>${c.tipo ? `<br><span class="fa-chip aviso">${esc(tipoTxt[c.tipo])}</span>` : ''}${v1 ? `<br><small class="muted">${esc(t('Visita 1 hecha: {0} de {1} temas.', v1.cubiertos.length, TEMAS.length))}</small>` : ''}</div><div class="fa-visitas">${b1}${b2}</div></div>`;
+  }).join('');
+  $$('[data-caso]').forEach(b => b.onclick = () => abreCaso(b.dataset.caso, +b.dataset.vis));
+  pintaBarra(); pintaChat(); pintaFb(); updMic(); estadoCons();
 }
+const regV1 = id => [...S.consultas].reverse().find(x => x.caso === id && (x.visita || 1) === 1) || null;
+const casoCons = () => vistaCaso(S.cons.caso, S.cons.visita || 1, S.cons.evol || 'bien');
 function estadoCons() {
   $('consEstado').textContent = !S.cons ? t('Elige un paciente para empezar.') : S.cons.fin ? t('Consulta terminada. Puedes empezar de nuevo o atender a otro paciente.') : getKey() ? t('Con tu clave de IA: el paciente responde con naturalidad a partir de su guion.') : t('Sin clave de IA: el paciente responde con su guion y solo entiende preguntas sobre los temas de la entrevista.');
 }
-function abreCaso(id) {
-  if (S.cons && S.cons.caso === id && !S.cons.fin) return $('preg').focus();
+function abreCaso(id, visita = 1) {
+  if (S.cons && S.cons.caso === id && (S.cons.visita || 1) === visita && !S.cons.fin) return $('preg').focus();
   if (S.cons && S.cons.turnos.length && !S.cons.fin && !confirm(t('Hay una consulta sin terminar. ¿Empezar otra?'))) return;
-  S.cons = {caso: id, lang: LANG, turnos: [], fin: false, fb: null}; S.esEjemplo = false; guarda(); pintaConsulta(); $('preg').focus();
+  const ev = visita === 2 ? evolucion(id, regV1(id)) : null;
+  S.cons = {caso: id, visita, evol: ev ? ev.tipo : null, evInfo: ev, modo: $('selModo').value, limite: +$('selTiempo').value, t0: Date.now(), dur: 0, agotado: false, lang: LANG, turnos: [], fin: false, fb: null, cierre: null};
+  S.esEjemplo = false; guarda(); pintaConsulta(); $('preg').focus();
+}
+/* barra de la consulta: modalidad, visita y cronómetro (modo ECOE) */
+let _reloj = null;
+const mmssR = s => String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(Math.max(0, Math.floor(s % 60))).padStart(2, '0');
+function pintaBarra() {
+  clearInterval(_reloj);
+  const c = S.cons;
+  if (!c) { $('consBar').innerHTML = ''; return; }
+  const chips = [c.modo === 'telefono' ? t('Consulta telefónica') : t('Consulta presencial'), (c.visita || 1) === 2 ? t('Visita 2 (seguimiento)') : t('Visita 1')];
+  const reloj = () => {
+    if (c !== S.cons) { clearInterval(_reloj); return; }   // un reloj antiguo nunca actúa sobre otra consulta
+    const pas = c.fin ? (c.dur || 0) : (Date.now() - c.t0) / 1000;
+    if (c.limite && !c.fin && pas >= c.limite) { finConsulta(true); return; }
+    const el = $('consReloj'); if (el) el.textContent = c.limite ? t('Tiempo restante: {0}', mmssR(c.limite - pas)) : t('Tiempo: {0}', mmssR(pas));
+    if (el) el.classList.toggle('fa-poco', !!c.limite && c.limite - pas < 60);
+  };
+  $('consBar').innerHTML = chips.map(x => `<span class="fa-chip">${esc(x)}</span>`).join(' ') + ` <span class="fa-chip${c.limite ? ' aviso' : ''}" id="consReloj" role="timer" aria-live="off"></span>`;
+  reloj(); if (!c.fin) _reloj = setInterval(reloj, 1000);
 }
 function pintaChat() {
-  const c = S.cons && CASO(S.cons.caso);
-  if (!c) { $('chat').innerHTML = `<p class="empty">${esc(t('Aún no has elegido paciente.'))}</p>`; return; }
-  $('chat').innerHTML = `<p class="fa-ctx">${esc((c.entrada[S.cons.lang] || c.entrada.es))}</p>` + S.cons.turnos.map((x, i) => x.de === 'est'
+  if (!S.cons) { $('chat').innerHTML = `<p class="empty">${esc(t('Aún no has elegido paciente.'))}</p>`; return; }
+  const c = casoCons();
+  $('chat').innerHTML = `<p class="fa-ctx">${S.cons.modo === 'telefono' ? ico('phone') + ' ' : ''}${esc((c.entrada[S.cons.lang] || c.entrada.es))}</p>` + S.cons.turnos.map((x, i) => x.de === 'est'
     ? `<div class="fa-msg est"><span class="fa-who">${esc(t('Tú'))}</span>${esc(x.txt)}</div>`
     : `<div class="fa-msg pac"><span class="fa-who">${esc(c.nombre[S.cons.lang] || c.nombre.es)}</span>${esc(x.txt)} <button class="fa-play" type="button" data-play="${i}" aria-label="${esc(t('Escuchar'))}">${ico('volume')}</button>${x.filtrado ? `<small class="fa-filt">${esc(t('El código descartó la respuesta de la IA (término de diagnóstico o cifra que no está en el guion) y usó la del guion.'))}</small>` : ''}</div>`).join('');
   $$('[data-play]').forEach(b => b.onclick = () => habla(S.cons.turnos[+b.dataset.play].txt, c, true));
@@ -2663,7 +3118,7 @@ $('envioOk').onchange = () => { $('envioSi').disabled = !$('envioOk').checked; }
 $('envioSi').onclick = () => cierraEnvio(true); $('envioNo').onclick = () => cierraEnvio(false);
 
 function promptPaciente(c, lg) {
-  const r = c.r[lg] || c.r.es;
+  const r = c.r[lg] || c.r.es, tel = S.cons && S.cons.modo === 'telefono', v2 = c.visita === 2;
   return `Eres ${c.nombre[lg] || c.nombre.es}, de ${c.edad} años: un paciente SIMULADO en una consulta de medicina de familia con un estudiante de Medicina que está practicando la entrevista clínica.
 Lo que sabes de ti (tu guion). No inventes nada clínicamente relevante fuera de esto:
 ${TEMAS.map(x => `- ${x.es}: ${r[x.id]}`).join('\n')}
@@ -2673,11 +3128,11 @@ Reglas:
 3. No conoces tu diagnóstico y no usas términos técnicos. Nunca digas: ${c.prohibidas.join(', ')}.
 4. Si te preguntan algo que no está en el guion, contesta de forma breve y coherente, sin cifras, resultados de pruebas ni diagnósticos nuevos.
 5. No des consejos médicos ni evalúes al estudiante. Si te habla con prisa o con términos técnicos, reacciona como lo haría una persona real.
-Escribe solo lo que dice el paciente, sin comillas ni acotaciones.`;
+${tel ? '6. La consulta es TELEFÓNICA: no ves al médico y no te puede explorar; si te pide algo que exija verte (tomarte la tensión, mirarte), dilo con naturalidad.\n' : ''}${v2 ? '7. Es una consulta de SEGUIMIENTO: ya estuviste en la consulta hace unas semanas; lo que ha pasado desde entonces está en tu guion.\n' : ''}${c.id === 'manuel' ? '8. Te acompaña tu hija Elena. Cuando hable ella, empieza su parte con «Elena:».\n' : ''}Escribe solo lo que dice el paciente, sin comillas ni acotaciones.`;
 }
 async function enviar() {
   const txt = $('preg').value.trim(); if (!S.cons || S.cons.fin || ocupado) return; if (!txt) return toast(t('Escribe o di una pregunta'));
-  const c = CASO(S.cons.caso), lg = S.cons.lang, nombre = c.nombre[lg] || c.nombre.es;
+  const c = casoCons(), lg = S.cons.lang, nombre = c.nombre[lg] || c.nombre.es;
   ocupado = true; updMic();
   try {
     let resp, filtrado = false;
@@ -2688,7 +3143,7 @@ async function enviar() {
       $('preg').value = ''; S.cons.turnos.push({de: 'est', txt}); pintaChat();
       $('consEstado').innerHTML = '<span class="spin"></span> ' + esc(t('{0} está pensando…', nombre));
       try {
-        const raw = (await llm([{role: 'system', content: promptPaciente(c, lg)}, ...hist], {max: 300})).trim().replace(/^["«“]+|["»”]+$/g, '').replace(new RegExp('^' + nombre + '\\s*:\\s*', 'i'), '');
+        const raw = (await llm([{role: 'system', content: promptPaciente(c, lg)}, ...hist], {max: 300})).trim().replace(/^["«“]+|["»”]+$/g, '').replace(new RegExp('^' + L(CASO(S.cons.caso).nombre).split(' ')[0] + '\\s*:\\s*', 'i'), '');
         if (revisaRespuestaIA(c, raw, lg).ok) resp = raw; else { resp = respuestaLocal(c, txt, lg); filtrado = true; }
       } catch (e) { resp = respuestaLocal(c, txt, lg); toast(e.message + ' · ' + t('Respuesta del guion.'), 7000); }
     } else { $('preg').value = ''; S.cons.turnos.push({de: 'est', txt}); resp = respuestaLocal(c, txt, lg); }
@@ -2696,25 +3151,83 @@ async function enviar() {
     pintaChat(); habla(resp, c); estadoCons();
   } finally { ocupado = false; updMic(); }
 }
-$('btnFin').onclick = () => {
-  if (!S.cons || !S.cons.turnos.length) return;
-  S.cons.fin = true; const a = analizaConsulta(S.cons.turnos, S.cons.lang);
-  S.consultas.push({caso: S.cons.caso, ts: Date.now(), cubiertos: a.cubiertos, preguntas: a.preguntas, abiertas: a.abiertas});
-  registra({tipo: 'consulta', caso: S.cons.caso, cubiertos: a.cubiertos.length}); try { window.speechSynthesis && speechSynthesis.cancel(); } catch {}
+function finConsulta(agotado = false) {
+  if (!S.cons || S.cons.fin) return;
+  if (!S.cons.turnos.length && !agotado) return;
+  clearInterval(_reloj); try { rec && escuchando && rec.stop(); } catch {}
+  S.cons.fin = true; S.cons.agotado = !!agotado; S.cons.dur = Math.round((Date.now() - S.cons.t0) / 1000);
+  const a = analizaConsulta(S.cons.turnos, S.cons.lang), ts = Date.now();
+  S.cons.reg = ts;
+  const dicho = S.cons.turnos.filter(x => x.de === 'est').map(x => x.txt).join(' \n '), pd = evaluaCierre(S.cons.caso, '', '', dicho, S.cons.lang);
+  S.consultas.push({caso: S.cons.caso, visita: S.cons.visita || 1, evol: S.cons.evol, modo: S.cons.modo, ts, cubiertos: a.cubiertos, preguntas: a.preguntas, abiertas: a.abiertas, dur: S.cons.dur, limite: S.cons.limite, agotado: S.cons.agotado, plan: pd ? pd.plan.filter(x => x.ok).map(x => x.id) : [], hip: []});
+  registra({tipo: 'consulta', caso: S.cons.caso, visita: S.cons.visita || 1, cubiertos: a.cubiertos.length});
+  try { window.speechSynthesis && speechSynthesis.cancel(); } catch {}
+  if (agotado) toast(t('Se acabó el tiempo de la estación. Completa el juicio clínico y el plan.'), 6000);
   pintaConsulta(); $('consFb').scrollIntoView({behavior: 'smooth'});
-};
-$('btnReinicia').onclick = () => { if (!S.cons) return; S.cons = {caso: S.cons.caso, lang: LANG, turnos: [], fin: false, fb: null}; S.esEjemplo = false; guarda(); pintaConsulta(); };
+}
+$('btnFin').onclick = () => finConsulta(false);
+$('btnReinicia').onclick = () => { if (!S.cons) return; const c = S.cons; S.cons = {...c, t0: Date.now(), dur: 0, agotado: false, lang: LANG, turnos: [], fin: false, fb: null, cierre: null, reg: null}; S.esEjemplo = false; guarda(); pintaConsulta(); };
+
+/* dictado por voz reutilizable para los cuadros de texto (cierre, tutor oral) */
+let _dictado = null;
+function dicta(boton, campo, lang) {
+  if (!SR) return toast(t('Tu navegador no transcribe la voz (prueba Chrome o Edge). Puedes escribir la pregunta.'), 7000);
+  if (_dictado) { try { _dictado.stop(); } catch {} return; }
+  const base = campo.value.trim() ? campo.value.trim() + ' ' : ''; let fin = '';
+  _dictado = new SR(); _dictado.lang = LOCALE[lang]; _dictado.interimResults = true; _dictado.continuous = true;
+  _dictado.onresult = e => { let inter = ''; for (let i = e.resultIndex; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) fin += r[0].transcript + ' '; else inter += r[0].transcript; } campo.value = (base + fin + inter).trim(); };
+  _dictado.onend = () => { _dictado = null; boton.classList.remove('fa-rec'); boton.setAttribute('aria-pressed', 'false'); campo.dispatchEvent(new Event('input')); };
+  _dictado.onerror = () => {};
+  try { _dictado.start(); boton.classList.add('fa-rec'); boton.setAttribute('aria-pressed', 'true'); } catch { _dictado = null; }
+}
+const micBtn = (id, lbl) => `<button class="btn btn-ghost btn-sm" id="${id}" type="button" aria-pressed="false">${ico('mic')} ${esc(lbl)}</button>`;
+
+const EST_TXT = {si: '✓', parcial: '~', no: '○'};
 function pintaFb() {
   if (!S.cons || !S.cons.fin) { $('consFb').innerHTML = `<h3>${esc(t('Análisis de la entrevista'))}</h3><p class="empty">${esc(t('Aparecerá al terminar la consulta.'))}</p>`; return; }
-  const c = CASO(S.cons.caso), a = analizaConsulta(S.cons.turnos, S.cons.lang), fb = S.cons.fb;
+  const c = casoCons(), a = analizaConsulta(S.cons.turnos, S.cons.lang), fb = S.cons.fb, lg = S.cons.lang;
+  const conCierre = !!CIERRE[S.cons.caso] && (S.cons.visita || 1) === 1;
+  /* 1) el cierre clínico va primero: es lo que se pide en la ECOE tras la entrevista */
+  if (conCierre && !S.cons.cierre) {
+    $('consFb').innerHTML = `<h3>${esc(t('Juicio clínico y plan'))}</h3><p>${esc(t('Antes de ver el análisis, escribe o dicta tu juicio clínico y el plan que propones. El código buscará los elementos clave; es orientativo.'))}</p>
+      <div class="field"><label for="cJuicio">${esc(t('Juicio clínico (qué le pasa y por qué)'))}</label><textarea id="cJuicio" rows="3"></textarea></div><div class="actions" style="margin-top:-6px">${micBtn('micJuicio', t('Dictar'))}</div>
+      <div class="field"><label for="cPlan">${esc(t('Plan (qué harías y qué acordarías con el paciente)'))}</label><textarea id="cPlan" rows="3"></textarea></div><div class="actions" style="margin-top:-6px">${micBtn('micPlan', t('Dictar'))}</div>
+      <div class="actions"><button class="btn btn-primary" id="btnCierre" type="button">${ico('check')} ${esc(t('Comprobar y ver el análisis'))}</button><button class="btn btn-ghost btn-sm" id="btnSinCierre" type="button">${esc(t('Ver el análisis sin juicio ni plan'))}</button></div>`;
+    $('micJuicio').onclick = () => dicta($('micJuicio'), $('cJuicio'), lg); $('micPlan').onclick = () => dicta($('micPlan'), $('cPlan'), lg);
+    $('btnCierre').onclick = () => guardaCierre($('cJuicio').value.trim(), $('cPlan').value.trim());
+    $('btnSinCierre').onclick = () => guardaCierre('', '', true);
+    return;
+  }
+  const cie = S.cons.cierre && !S.cons.cierre.omitido ? S.cons.cierre.res : null;
+  const cp = competencias(a, conCierre ? cie : null, S.cons);
+  const ev = S.cons.visita === 2 ? S.cons.evInfo : null;
+  const labelEl = (arr, id) => L(arr.find(x => x.id === id));
   $('consFb').innerHTML = `<h3>${esc(t('Análisis de la entrevista'))} <span class="fa-chip ${a.pct >= 70 ? 'ok' : 'aviso'}">${esc(t('{0} de {1} temas explorados', a.cubiertos.length, TEMAS.length))}</span></h3>
+    ${ev ? `<div class="${ev.tipo === 'bien' ? 'okbox' : 'aviso'}" style="display:block"><b>${esc(ev.tipo === 'bien' ? t('Por qué ha evolucionado bien') : t('Por qué ha evolucionado así'))}</b><br>${esc(ev.tipo === 'bien' ? t('En la visita 1 exploraste lo esencial y acordaste un plan que funcionó.') : [ev.faltanTemas.length ? t('En la visita 1 no exploraste: {0}.', ev.faltanTemas.map(id => L(TEMA(id))).join(', ')) : '', !ev.planOk ? t('No acordaste ninguno de estos elementos del plan: {0}.', VISITA2[S.cons.caso].plan.map(id => labelEl(CIERRE[S.cons.caso].plan, id)).join('; ')) : ''].filter(Boolean).join(' '))}</div>` : ''}
+    <h4>${esc(t('Competencias de la entrevista (lista de verificación tipo ECOE)'))}</h4>
+    <div class="table-wrap"><table class="fa-comp"><tbody>${COMPETENCIAS.filter(x => cp[x.id].est).map(x => `<tr class="${cp[x.id].est}"><td aria-hidden="true">${EST_TXT[cp[x.id].est]}</td><th scope="row">${esc(L(x))}</th><td>${esc({si: t('conseguido'), parcial: t('en parte'), no: t('pendiente')}[cp[x.id].est])}</td><td class="muted">${esc(cp[x.id].det)}</td></tr>`).join('')}</tbody></table></div>
+    <p class="help">${esc(t('Calculado por el código a partir de tus preguntas: orienta tu práctica, no es una nota. Una pregunta formulada de forma poco habitual puede no reconocerse.'))}</p>
+    ${cie ? `<h4>${esc(t('Tu juicio clínico y tu plan'))}</h4><div class="fa-fases"><div><h4>${esc(t('Juicio clínico'))}</h4><ul class="fa-ul">${cie.hip.map(x => `<li class="${x.ok ? 'si' : 'no'}">${x.ok ? '✓' : '○'} ${esc(labelEl(CIERRE[S.cons.caso].hip, x.id))}</li>`).join('')}</ul></div><div><h4>${esc(t('Plan'))}</h4><ul class="fa-ul">${cie.plan.map(x => `<li class="${x.ok ? 'si' : 'no'}">${x.ok ? '✓' : '○'} ${esc(labelEl(CIERRE[S.cons.caso].plan, x.id))}</li>`).join('')}</ul></div></div>
+      <p class="help">${esc(t('El plan cuenta tanto si lo escribiste como si se lo propusiste al paciente durante la consulta.'))}</p>` : ''}
     <p>${esc(t('Has hecho {0} preguntas; {1} con formato abierto.', a.preguntas, a.abiertas))}</p>
     <div class="fa-fases">${FASES.map(f => `<div><h4>${esc(L(f))}</h4><ul class="fa-ul">${TEMAS.filter(x => x.fase === f.id).map(x => `<li class="${a.cubiertos.includes(x.id) ? 'si' : 'no'}">${a.cubiertos.includes(x.id) ? '✓' : '○'} ${esc(L(x))}</li>`).join('')}</ul></div>`).join('')}</div>
-    <p class="help">${esc(t('Detección por palabras clave, hecha por el código: es orientativa y una pregunta formulada de forma poco habitual puede no reconocerse.'))}</p>
     <h4>${esc(t('Lo que este caso quiere enseñar'))}</h4><ul class="fa-ul">${(c.docente[LANG] || c.docente.es).map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+    ${VISITA2[S.cons.caso] && (S.cons.visita || 1) === 1 ? `<div class="actions"><button class="btn btn-primary" id="btnVis2" type="button">${ico('calendar')} ${esc(t('Ver cómo vuelve en la visita 2'))}</button></div>` : ''}
     <h4>${esc(t('Comentario de la IA (opcional)'))}</h4>
     ${fb ? pintaComentario(fb) : `<p class="help">${esc(t('Con tu clave, la IA comenta tu entrevista citando tus propias palabras; el código comprueba cada cita. No pone notas.'))}</p><div class="actions"><button class="btn btn-ghost" id="btnComIA" type="button">${ico('sparkles')} ${esc(t('Pedir comentario'))}</button></div>`}`;
   if ($('btnComIA')) $('btnComIA').onclick = comentarioIA;
+  if ($('btnVis2')) $('btnVis2').onclick = () => { abreCaso(S.cons.caso, 2); window.scrollTo({top: 0, behavior: 'smooth'}); };
+}
+function guardaCierre(juicio, plan, omitido = false) {
+  if (!omitido && !juicio && !plan) return toast(t('Escribe al menos el juicio clínico o el plan.'));
+  const dicho = S.cons.turnos.filter(x => x.de === 'est').map(x => x.txt).join(' \n ');
+  const res = omitido ? null : evaluaCierre(S.cons.caso, juicio, plan, dicho, S.cons.lang);
+  S.cons.cierre = omitido ? {omitido: true} : {juicio, plan, res};
+  const reg = S.consultas.find(x => x.ts === S.cons.reg);
+  const planDicho = evaluaCierre(S.cons.caso, '', '', dicho, S.cons.lang);
+  if (reg) { reg.hip = res ? res.hip.filter(x => x.ok).map(x => x.id) : []; reg.plan = (res || planDicho).plan.filter(x => x.ok).map(x => x.id); }
+  registra({tipo: 'cierre', caso: S.cons.caso, hip: reg ? reg.hip.length : 0, plan: reg ? reg.plan.length : 0, omitido});
+  pintaFb();
 }
 function pintaComentario(fb) {
   const li = x => `<li>${x.ok ? '✓' : '⚠'} ${esc(x.texto)}${x.cita ? `<br><small class="muted">${x.ok ? '«' + esc(x.cita) + '»' : esc(t('La cita no aparece en lo que dijiste: tómalo con cautela.'))}</small>` : ''}</li>`;
@@ -2722,15 +3235,17 @@ function pintaComentario(fb) {
 }
 async function comentarioIA() {
   if (!pideClave()) return;
-  const c = CASO(S.cons.caso), a = analizaConsulta(S.cons.turnos, S.cons.lang), suyas = S.cons.turnos.filter(x => x.de === 'est').map(x => x.txt).join('\n');
+  const c = casoCons(), a = analizaConsulta(S.cons.turnos, S.cons.lang), suyas = S.cons.turnos.filter(x => x.de === 'est').map(x => x.txt).join('\n') + (S.cons.cierre && S.cons.cierre.juicio !== undefined ? '\n' + S.cons.cierre.juicio + '\n' + S.cons.cierre.plan : '');
   const dialogo = S.cons.turnos.map(x => (x.de === 'est' ? 'ESTUDIANTE: ' + scrub(x.txt).t : 'PACIENTE: ' + x.txt)).join('\n');
   if (!(await pideEnvio(dialogo, 0))) return;
   $('btnComIA').disabled = true; $('btnComIA').innerHTML = '<span class="spin"></span> ' + esc(t('Analizando…'));
   try {
-    const raw = await llmJSON([{role: 'system', content: 'Eres profesor de medicina de familia y das feedback formativo sobre entrevistas clínicas. Respondes SOLO con JSON válido.'}, {role: 'user', content:
+    const raw = await llmJSON([{role: 'system', content: 'Eres profesor de medicina de familia y das feedback formativo sobre entrevistas clínicas y razonamiento clínico. Respondes SOLO con JSON válido.'}, {role: 'user', content:
 `Comenta la entrevista de un estudiante con un paciente simulado (${c.nombre.es}). El código ya ha calculado qué temas exploró; no los recuentes, úsalos como dato.
 Temas explorados: ${a.cubiertos.map(id => TEMA(id).es).join('; ') || 'ninguno'}
 Temas sin explorar: ${a.faltan.map(id => TEMA(id).es).join('; ') || 'ninguno'}
+${S.cons.cierre && S.cons.cierre.res ? `Juicio clínico del estudiante: ${scrub(S.cons.cierre.juicio).t}\nPlan del estudiante: ${scrub(S.cons.cierre.plan).t}\nElementos clave del caso que el código NO encontró: ${[...S.cons.cierre.res.hip, ...S.cons.cierre.res.plan].filter(x => !x.ok).map(x => [...CIERRE[S.cons.caso].hip, ...CIERRE[S.cons.caso].plan].find(y => y.id === x.id).es).join('; ') || 'ninguno'}` : ''}
+${S.cons.modo === 'telefono' ? 'La consulta fue telefónica.' : ''}
 Devuelve SOLO este JSON: {"fortalezas":[{"texto":"…","cita":"fragmento LITERAL de lo que dijo el ESTUDIANTE"}],"mejoras":[{"texto":"…","cita":"fragmento literal del estudiante, o vacío si es algo que no hizo"}]}
 De 2 a 4 elementos en cada lista. Sé concreto y amable. No pongas nota, puntuación ni porcentaje. ${INSTR_IDIOMA()}
 
@@ -2743,7 +3258,65 @@ ${dialogo}`}], {max: 1500});
   } catch (e) { toast(e.message, 8000); pintaFb(); }
 }
 
-/* ── 3 · laboratorio de decisiones ── */
+/* ── 3 · tutor oral: explicar en voz alta antes de ver la respuesta (autoexplicación y examen oral) ── */
+function raMasDebil() { const m = modelo(S.eventos); let best = CURR.ra[0].id, v = 2; for (const r of CURR.ra) { const d = m.dom[r.id] === null ? 0.5 : m.dom[r.id]; if (d < v) { v = d; best = r.id; } } return best; }
+function nuevaOral(ra) { S.orales = S.orales || {}; const hechos = S.orales[ra] || []; S.oral = {ra, item: siguienteOral(ra, hechos), txt: '', fb: null, visto: false, auto: null, rep: '', fb2: null}; guarda(); }
+function pintaTutor() {
+  if (!S.oral) nuevaOral(raMasDebil());
+  const o = S.oral, q = ITEM[o.item], x = q[LANG] || q.es, hechos = Object.values(S.orales || {}).reduce((n, a) => n + a.length, 0);
+  $('tutorSel').innerHTML = `<div class="fa-row"><div class="field" style="flex:1 1 260px;margin:0"><label for="oralRa">${esc(t('Resultado de aprendizaje'))}</label><select id="oralRa">${CURR.ra.map(r => `<option value="${r.id}"${r.id === o.ra ? ' selected' : ''}>RA ${r.id} · ${esc(L(UNI(r.u)))}</option>`).join('')}</select></div><span class="fa-chip">${esc(hechos === 1 ? t('1 explicación hecha') : t('{0} explicaciones hechas', hechos))}</span></div>`;
+  $('oralRa').onchange = () => { nuevaOral($('oralRa').value); pintaTutor(); };
+  const li = z => `<li>${z.ok === false ? '⚠' : '✓'} ${esc(z.texto)}${z.cita ? `<br><small class="muted">${z.ok ? '«' + esc(z.cita) + '»' : esc(t('La cita no aparece en lo que dijiste: tómalo con cautela.'))}</small>` : ''}</li>`;
+  const fbHtml = f => `<p><b>${esc(t('Lo que está bien'))}</b></p><ul class="fa-ul">${f.bien.map(li).join('') || '<li>—</li>'}</ul><p><b>${esc(t('Lo que falta o hay que precisar'))}</b></p><ul class="fa-ul">${f.falta.map(z => `<li>○ ${esc(z.texto)}</li>`).join('') || '<li>—</li>'}</ul>${f.quitados ? `<div class="aviso">${esc(t('Se han quitado {0} frase(s) del comentario porque ponían una nota: la IA no califica.', f.quitados))}</div>` : ''}`;
+  $('tutorCard').innerHTML = `<p class="fa-tags"><span class="fa-chip">RA ${q.ra}</span> <span class="fa-chip">${esc(t('Bloom: {0}', t(['', 'recordar', 'comprender', 'aplicar', 'analizar'][q.b])))}</span></p>
+    <h3 class="fa-q" id="oralQ" tabindex="-1">${esc(x.q)}</h3>
+    <p class="help">${esc(t('Sin mirar opciones: explica en voz alta (o escribe) cómo lo resolverías y por qué, como si se lo contaras a un compañero o al tribunal de un examen oral.'))}</p>
+    <div class="field"><label for="oralTxt">${esc(t('Tu explicación'))}</label><textarea id="oralTxt" rows="5" ${o.visto ? 'readonly' : ''}>${esc(o.txt)}</textarea></div>
+    ${o.visto ? '' : `<div class="actions">${micBtn('oralMic', t('Explicar en voz alta'))}<button class="btn btn-primary" id="oralIA" type="button">${ico('sparkles')} ${esc(t('Feedback de la IA'))}</button><button class="btn btn-ghost" id="oralVer" type="button">${ico('eye')} ${esc(t('Comparar con la respuesta'))}</button></div><p class="help">${esc(t('Sin clave de IA, compara tú mismo tu explicación con la de referencia.'))}</p>`}
+    ${o.fb ? `<h4>${esc(t('Comentario del tutor (IA)'))}</h4>${fbHtml(o.fb)}` : ''}
+    ${o.fb && o.fb.repregunta ? `<div class="card fa-sub"><p><b>${esc(t('Pregunta de seguimiento del tribunal'))}</b></p><p>${esc(o.fb.repregunta)}</p>${o.fb2 ? `<p class="muted">${esc(o.rep)}</p>${fbHtml(o.fb2)}` : `<div class="field"><label for="oralRep">${esc(t('Tu respuesta'))}</label><textarea id="oralRep" rows="3">${esc(o.rep)}</textarea></div><div class="actions">${micBtn('repMic', t('Responder en voz alta'))}<button class="btn btn-primary" id="oralRepIA" type="button">${esc(t('Enviar respuesta'))}</button></div>`}</div>` : ''}
+    ${o.visto ? `<div class="okbox" style="display:block"><b>${esc(t('Respuesta de referencia'))}:</b> ${esc(x.o[q.c])}<br>${esc(x.e)}</div>
+      ${o.auto ? `<p class="muted">${esc(t('Tu valoración: {0}.', {si: t('la incluía'), parcial: t('en parte'), no: t('no la incluía')}[o.auto]))}</p>` : `<p><b>${esc(t('¿Tu explicación incluía la idea clave?'))}</b></p><div class="actions" style="margin-top:0"><button class="btn btn-ghost btn-sm" type="button" data-auto="si">${esc(t('Sí'))}</button><button class="btn btn-ghost btn-sm" type="button" data-auto="parcial">${esc(t('En parte'))}</button><button class="btn btn-ghost btn-sm" type="button" data-auto="no">${esc(t('No'))}</button></div>`}
+      <div class="actions"><button class="btn btn-primary" id="oralSig" type="button">${ico('right')} ${esc(t('Siguiente explicación'))}</button></div>` : ''}`;
+  const tx = $('oralTxt'); tx.oninput = () => { o.txt = tx.value; guarda(); };
+  if ($('oralMic')) $('oralMic').onclick = () => dicta($('oralMic'), tx, LANG);
+  if ($('oralVer')) $('oralVer').onclick = () => { if (!o.txt.trim()) return toast(t('Explica primero tu razonamiento: es lo que fija el aprendizaje.')); o.visto = true; guarda(); pintaTutor(); };
+  if ($('oralIA')) $('oralIA').onclick = () => tutorIA(false);
+  if ($('oralRep')) { $('oralRep').oninput = () => { o.rep = $('oralRep').value; guarda(); }; $('repMic').onclick = () => dicta($('repMic'), $('oralRep'), LANG); $('oralRepIA').onclick = () => tutorIA(true); }
+  $$('[data-auto]').forEach(b => b.onclick = () => { o.auto = b.dataset.auto; registra({tipo: 'oral', item: o.item, ra: o.ra, auto: o.auto, ia: !!o.fb}); pintaTutor(); });
+  if ($('oralSig')) $('oralSig').onclick = () => { if (!o.auto) registra({tipo: 'oral', item: o.item, ra: o.ra, auto: null, ia: !!o.fb}); (S.orales[o.ra] = S.orales[o.ra] || []).push(o.item); nuevaOral(o.ra); pintaTutor(); $('oralQ').focus(); };
+}
+async function tutorIA(seguimiento) {
+  const o = S.oral, q = ITEM[o.item], x = q[LANG] || q.es, mio = seguimiento ? o.rep : o.txt;
+  if (!mio.trim()) return toast(t('Explica primero tu razonamiento: es lo que fija el aprendizaje.'));
+  if (!pideClave()) return;
+  const sc = scrub(mio);
+  if (!(await pideEnvio(sc.t, sc.n || 0))) return;
+  const btn = seguimiento ? $('oralRepIA') : $('oralIA'); btn.disabled = true; btn.innerHTML = '<span class="spin"></span> ' + esc(t('Analizando…'));
+  try {
+    const raw = await llmJSON([{role: 'system', content: 'Eres profesor de medicina de familia y haces de tribunal de examen oral formativo. Respondes SOLO con JSON válido.'}, {role: 'user', content:
+`Un estudiante de 5.º de Medicina explica en voz alta cómo resolvería una pregunta, sin haber visto las opciones.
+Resultado de aprendizaje: ${RA(q.ra).lit}
+Pregunta: ${q.es.q}
+Respuesta correcta de referencia: ${q.es.o[q.c]}
+Explicación de referencia: ${q.es.e}
+${seguimiento ? `Pregunta de seguimiento que le hiciste: ${o.fb.repregunta}\n` : ''}
+Devuelve SOLO este JSON: {"bien":[{"texto":"…","cita":"fragmento LITERAL de lo que dijo el estudiante"}],"falta":[{"texto":"idea que falta o error que corregir"}]${seguimiento ? '' : ',"repregunta":"una pregunta breve de seguimiento, como haría un tribunal, que le obligue a razonar el punto más débil"'}}
+De 1 a 4 elementos en cada lista. Corrige con claridad cualquier error conceptual. Sé concreto y amable. No pongas nota, puntuación ni porcentaje. ${INSTR_IDIOMA()}
+
+EXPLICACIÓN DEL ESTUDIANTE:
+${sc.t}`}], {max: 1400});
+    let quitados = 0;
+    const lim = arr => (Array.isArray(arr) ? arr : []).map(z => ({texto: String(z.texto || '').trim(), cita: String(z.cita || '').trim()})).filter(z => z.texto).filter(z => { if (pareceNota(z.texto)) { quitados++; return false; } return true; }).slice(0, 5);
+    const bien = lim(raw.bien).map(z => ({...z, ok: !z.cita || esFiel(mio, z.cita)})), falta = lim(raw.falta);
+    const rep = String(raw.repregunta || '').trim();
+    const f = {bien, falta, quitados, repregunta: !seguimiento && rep && !pareceNota(rep) ? rep : ''};
+    if (seguimiento) o.fb2 = f; else { o.fb = f; o.visto = true; }
+    await guardaYa(); pintaTutor();
+  } catch (e) { toast(e.message, 8000); pintaTutor(); }
+}
+
+/* ── 4 · laboratorio de decisiones ── */
 function pintaLab() { calcBayes(); calcNnt(); calcAdh(); pintaReto(); pintaAzar(); }
 function calcBayes() {
   const s = +$('bS').value, e = +$('bE').value, p = +$('bP').value, r = bayes(s / 100, e / 100, p / 100), m = r.mil;
@@ -2785,7 +3358,7 @@ function pintaAzar() {
   $('azarTabla').innerHTML = `<table><thead><tr><th>${esc(t('Opciones que quedan'))}</th><th>${esc(t('Valor medio de contestar'))}</th><th>${esc(t('Conclusión'))}</th></tr></thead><tbody>${[4, 3, 2].map(k => { const v = valorAzar(k); return `<tr><td>${k}</td><td>${esc(dec(v, 3))}</td><td>${esc(v < 0.01 ? t('Prácticamente igual que dejarla en blanco') : t('Conviene contestar'))}</td></tr>`; }).join('')}</tbody></table>`;
 }
 
-/* ── 4 · simulacro ── */
+/* ── 5 · simulacro ── */
 function pintaSim() {
   const s = S.sim;
   if (!s) { $('simCard').innerHTML = `<div class="field" style="max-width:320px"><label for="simN">${esc(t('Número de preguntas'))}</label><select id="simN"><option value="16">16</option><option value="24" selected>24</option><option value="40">40</option></select></div><div class="actions"><button class="btn btn-primary" id="btnSimGo" type="button">${ico('play')} ${esc(t('Empezar el simulacro'))}</button></div><p class="help">${esc(t('El examen real tiene 80 preguntas tipo test y 10 sobre casos clínicos; el banco de esta versión tiene 40.'))}</p>`;
@@ -2810,10 +3383,10 @@ function pintaSim() {
   if ($('btnSimNuevo')) $('btnSimNuevo').onclick = () => { S.sim = null; guarda(); pintaSim(); };
 }
 
-/* ── 5 · progreso ── */
+/* ── 6 · progreso ── */
 function pintaProgreso() {
   const m = modelo(S.eventos), resp = S.eventos.filter(e => e.tipo === 'resp'), ok = resp.filter(e => e.ok).length, sims = S.eventos.filter(e => e.tipo === 'sim'), retos = S.eventos.filter(e => e.tipo === 'reto');
-  $('progDom').innerHTML = `<div class="fa-kpis"><div><b>${resp.length}</b><span>${esc(t('respuestas'))}</span></div><div><b>${resp.length ? esc(pct(ok / resp.length)) : '—'}</b><span>${esc(t('aciertos'))}</span></div><div><b>${S.consultas.length}</b><span>${esc(t('consultas'))}</span></div><div><b>${retos.length}</b><span>${esc(t('retos'))}</span></div><div><b>${sims.length ? esc(dec(sims.at(-1).nota, 2)) : '—'}</b><span>${esc(t('último simulacro'))}</span></div></div>
+  $('progDom').innerHTML = `<div class="fa-kpis"><div><b>${resp.length}</b><span>${esc(t('respuestas'))}</span></div><div><b>${resp.length ? esc(pct(ok / resp.length)) : '—'}</b><span>${esc(t('aciertos'))}</span></div><div><b>${S.consultas.length}</b><span>${esc(t('consultas'))}</span></div><div><b>${S.consultas.filter(c => c.visita === 2).length}</b><span>${esc(t('segundas visitas'))}</span></div><div><b>${S.eventos.filter(e => e.tipo === 'oral').length}</b><span>${esc(t('explicaciones orales'))}</span></div><div><b>${retos.length}</b><span>${esc(t('retos'))}</span></div><div><b>${sims.length ? esc(dec(sims.at(-1).nota, 2)) : '—'}</b><span>${esc(t('último simulacro'))}</span></div></div>
     <div class="table-wrap"><table><thead><tr><th>RA</th><th>${esc(t('Resultado de aprendizaje (guía)'))}</th><th>${esc(t('Respuestas'))}</th><th>${esc(t('Dominio'))}</th></tr></thead><tbody>${CURR.ra.map(r => `<tr><td><b>${r.id}</b></td><td>${esc(raTxt(r))}</td><td>${m.nRa[r.id]}</td><td class="fa-domcell">${barra(m.dom[r.id])}</td></tr>`).join('')}</tbody></table></div>`;
   [['fTest', 'test'], ['fCasos', 'casos'], ['fTutor', 'tutor'], ['fCaso', 'caso'], ['fPort', 'portafolio']].forEach(([id, k]) => { $(id).value = S.notas[k] ?? ''; });
   calcFinal(false);
@@ -2831,20 +3404,20 @@ function calcFinal(guardar = true) {
 const fecha = ts => new Date(ts).toLocaleString(locale());
 function informeMd() {
   const m = modelo(S.eventos), resp = S.eventos.filter(e => e.tipo === 'resp'), ok = resp.filter(e => e.ok).length;
-  return `## ${t('Resumen')}\n- ${t('Respuestas')}: ${resp.length}${resp.length ? ` (${t('aciertos')}: ${pct(ok / resp.length)})` : ''}\n- ${t('consultas')}: ${S.consultas.length}\n- ${t('Seudónimo')}: ${S.seud}\n\n## ${t('Dominio por resultado de aprendizaje')}\n| RA | ${t('Respuestas')} | ${t('Dominio')} |\n|---|---|---|\n${CURR.ra.map(r => `| ${r.id} · ${L(UNI(r.u))} | ${m.nRa[r.id]} | ${m.dom[r.id] === null ? t('sin datos') : pct(m.dom[r.id]) + ' · ' + t(nivel(m.dom[r.id]))} |`).join('\n')}\n\n## ${t('Consultas simuladas')}\n${S.consultas.length ? S.consultas.map(c => `- ${fecha(c.ts)} · ${L(CASO(c.caso).nombre)}: ${t('{0} de {1} temas explorados', c.cubiertos.length, TEMAS.length)}; ${t('sin explorar')}: ${TEMAS.filter(x => !c.cubiertos.includes(x.id)).map(x => L(x)).join(', ') || '—'}`).join('\n') : '- —'}\n\n## ${t('Simulacros')}\n${S.eventos.filter(e => e.tipo === 'sim').map(e => `- ${fecha(e.ts)}: ${dec(e.nota, 2)} (${e.a}/${e.e}/${e.b})`).join('\n') || '- —'}`;
+  return `## ${t('Resumen')}\n- ${t('Respuestas')}: ${resp.length}${resp.length ? ` (${t('aciertos')}: ${pct(ok / resp.length)})` : ''}\n- ${t('consultas')}: ${S.consultas.length}\n- ${t('Seudónimo')}: ${S.seud}\n\n## ${t('Dominio por resultado de aprendizaje')}\n| RA | ${t('Respuestas')} | ${t('Dominio')} |\n|---|---|---|\n${CURR.ra.map(r => `| ${r.id} · ${L(UNI(r.u))} | ${m.nRa[r.id]} | ${m.dom[r.id] === null ? t('sin datos') : pct(m.dom[r.id]) + ' · ' + t(nivel(m.dom[r.id]))} |`).join('\n')}\n\n## ${t('Consultas simuladas')}\n${S.consultas.length ? S.consultas.map(c => `- ${fecha(c.ts)} · ${L(CASO(c.caso).nombre)} · ${c.visita === 2 ? t('Visita 2 (seguimiento)') : t('Visita 1')}${c.modo === 'telefono' ? ' · ' + t('Consulta telefónica') : ''}: ${t('{0} de {1} temas explorados', c.cubiertos.length, TEMAS.length)}${c.plan && c.plan.length ? '; ' + t('elementos del plan: {0}', c.plan.length) : ''}; ${t('sin explorar')}: ${TEMAS.filter(x => !c.cubiertos.includes(x.id)).map(x => L(x)).join(', ') || '—'}`).join('\n') : '- —'}\n\n## ${t('Tutor oral')}\n- ${t('explicaciones orales')}: ${S.eventos.filter(e => e.tipo === 'oral').length}\n\n## ${t('Simulacros')}\n${S.eventos.filter(e => e.tipo === 'sim').map(e => `- ${fecha(e.ts)}: ${dec(e.nota, 2)} (${e.a}/${e.e}/${e.b})`).join('\n') || '- —'}`;
 }
-$('btnWord').onclick = async () => { try { dl('familia_progreso.docx', await wordDeMarkdown(informeMd(), {titulo: APP_NAME + ' · ' + t('Informe de progreso'), subtitulo: new Date().toLocaleDateString(locale()), pie: t('El dominio es una estimación del modelo a partir de tus respuestas, no una nota. Contenido de la v1.0 pendiente de revisión por el profesorado.')})); } catch (e) { toast(e.message, 7000); } };
+$('btnWord').onclick = async () => { try { dl('familia_progreso.docx', await wordDeMarkdown(informeMd(), {titulo: APP_NAME + ' · ' + t('Informe de progreso'), subtitulo: new Date().toLocaleDateString(locale()), pie: t('El dominio es una estimación del modelo a partir de tus respuestas, no una nota. Contenido de la v2.0 pendiente de revisión por el profesorado.')})); } catch (e) { toast(e.message, 7000); } };
 $('btnCsv').onclick = () => { const r = S.eventos.filter(e => e.tipo === 'resp'); if (!r.length) return toast(t('Aún no hay respuestas')); dl('familia_respuestas.csv', csvDe([t('fecha'), t('pregunta'), 'RA', 'Bloom', t('acierto'), t('origen')], r.map(e => [new Date(e.ts).toISOString(), e.item, ITEM[e.item].ra, ITEM[e.item].b, e.ok ? t('sí') : t('no'), e.sim ? t('simulacro') : t('ruta')])), 'text/csv;charset=utf-8'); };
 function datosAnonimos() {
-  return {formato: 'familia/1', app: APP_NAME, version: '1.0.0', asignatura: CURR.codigo, seudonimo: S.seud, generado: new Date().toISOString(),
-    diccionario: {resp: 'item = id de pregunta; ra = resultado de aprendizaje; b = nivel de Bloom (1-4); ok = acierto; sim = respondida en un simulacro', reto: 'sub = tipo de reto; ok = acierto', sim: 'a/e/b = aciertos/errores/en blanco; n = preguntas; nota = sobre 10 con −0,33', consulta: 'caso; cubiertos = ids de temas de la entrevista detectados por el código; preguntas = número de preguntas; abiertas = preguntas con formato abierto'},
+  return {formato: 'familia/2', app: APP_NAME, version: '2.0.0', asignatura: CURR.codigo, seudonimo: S.seud, generado: new Date().toISOString(),
+    diccionario: {resp: 'item = id de pregunta; ra = resultado de aprendizaje; b = nivel de Bloom (1-4); ok = acierto; sim = respondida en un simulacro', reto: 'sub = tipo de reto; ok = acierto', sim: 'a/e/b = aciertos/errores/en blanco; n = preguntas; nota = sobre 10 con −0,33', consulta: 'caso; visita = 1 o 2 (seguimiento); evol = evolución en la visita 2 (bien/mal); modo = presencial o telefono; cubiertos = ids de temas de la entrevista detectados por el código; preguntas = número de preguntas; abiertas = preguntas con formato abierto; dur = segundos; limite = segundos del modo ECOE (0 = sin límite); agotado = se acabó el tiempo; hip/plan = ids de elementos del juicio y del plan detectados por el código', cierre: 'caso; hip/plan = número de elementos detectados; omitido = sin juicio ni plan', oral: 'item = pregunta explicada en voz alta; ra; auto = autovaloración (si/parcial/no); ia = pidió feedback a la IA'},
     eventos: S.eventos.filter(e => e.tipo !== 'consulta').map(e => e.tipo === 'resp' ? {tipo: 'resp', item: e.item, ra: ITEM[e.item].ra, b: ITEM[e.item].b, ok: !!e.ok, sim: !!e.sim, ts: new Date(e.ts).toISOString()} : {...e, ts: new Date(e.ts).toISOString()}),
-    consultas: S.consultas.map(c => ({caso: c.caso, ts: new Date(c.ts).toISOString(), cubiertos: c.cubiertos, preguntas: c.preguntas, abiertas: c.abiertas}))};
+    consultas: S.consultas.map(c => ({caso: c.caso, visita: c.visita || 1, evol: c.evol || null, modo: c.modo || 'presencial', ts: new Date(c.ts).toISOString(), cubiertos: c.cubiertos, preguntas: c.preguntas, abiertas: c.abiertas, dur: c.dur ?? null, limite: c.limite || 0, agotado: !!c.agotado, hip: c.hip || [], plan: c.plan || []}))};
 }
 $('btnJson').onclick = () => dl('familia_' + S.seud + '.json', JSON.stringify(datosAnonimos(), null, 1), 'application/json');
-$('btnBorrar').onclick = () => { if (!confirm(t('Se borrará todo tu progreso de este navegador. ¿Continuar?'))) return; S = {eventos: [], actual: null, cons: null, consultas: [], sim: null, retoSem: '', retoVer: false, notas: {}, seud: S.seud, esEjemplo: false}; guardaYa(); pintaProgreso(); toast(t('Progreso borrado')); };
+$('btnBorrar').onclick = () => { if (!confirm(t('Se borrará todo tu progreso de este navegador. ¿Continuar?'))) return; S = {eventos: [], actual: null, cons: null, consultas: [], sim: null, retoSem: '', retoVer: false, notas: {}, seud: S.seud, esEjemplo: false, orales: {}, oral: null}; guardaYa(); pintaProgreso(); toast(t('Progreso borrado')); };
 
-/* ── 6 · guía docente ── */
+/* ── 7 · guía docente ── */
 const OBS = ['obs.verbos', 'obs.alineacion', 'obs.carga', 'obs.promedio', 'obs.cortas', 'obs.biblio', 'obs.timon'];
 function pintaGuia() {
   const h = CURR.horas;
@@ -2863,6 +3436,8 @@ $('btnGift').onclick = () => dl('familia_banco_' + LANG + '.gift.txt', bancoGIFT
 (async () => {
   const p = await cargaEstado(); if (p) S = {...S, ...p};
   if (!S.seud) { S.seud = 'E-' + Math.random().toString(36).slice(2, 8).toUpperCase(); guarda(); }
+  if (S.cons) S.cons = {visita: 1, modo: 'presencial', limite: 0, t0: Date.now(), dur: 0, ...S.cons};   // consultas guardadas con la v1.0
+  S.orales = S.orales || {};
   iniciaUI(); if (S.esEjemplo) S.cons = consultaDemo(LANG);
   try { window.speechSynthesis && speechSynthesis.getVoices(); } catch {}
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') guardaYa(); });
